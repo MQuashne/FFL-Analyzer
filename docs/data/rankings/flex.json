@@ -1,19 +1,22 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/flex.php",
-  "fetched_at": "2026-12-03T06:25:45.621279+00:00",
+  "fetched_at": "2026-12-04T07:34:23.257474+00:00",
   "headers": [
     "",
     "",
     "",
     "",
     "",
+    "CONSENSUS SENTIMENT",
     "THIS WEEK",
     "RK",
     "WSIS",
     "Player Name",
     "POS",
     "OPP",
+    "UPSIDE (?)",
+    "BUST (?)",
     "MATCHUP (?)"
   ],
   "rows": [
@@ -23,6 +26,8 @@
       "Jahmyr Gibbs (DET)",
       "RB1",
       "at ATL",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
@@ -31,6 +36,8 @@
       "Bijan Robinson (ATL)",
       "RB2",
       "vs. DET",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
@@ -39,30 +46,38 @@
       "Jaxon Smith-Njigba (SEA)",
       "WR1",
       "vs. DAL",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
       "4",
       "",
-      "Christian McCaffrey (SF)",
+      "Bucky Irving (TB)",
       "RB3",
-      "at NYG",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
+      "vs. LAC",
+      "Coach Upside rating",
+      "Coach Bust rating",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
       "5",
       "",
-      "Bucky Irving (TB)",
+      "Christian McCaffrey (SF)",
       "RB4",
-      "vs. LAC",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+      "at NYG",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
       "6",
       "",
-      "James Cook III (BUF)",
+      "James Cook III (BUF) Q",
       "RB5",
       "at NE",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
@@ -71,6 +86,8 @@
       "Jonah Coleman (DEN)",
       "RB6",
       "vs. MIA",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
@@ -79,63 +96,79 @@
       "Chuba Hubbard (CAR)",
       "RB7",
       "at MIN",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
       "9",
       "",
-      "Blake Corum (LAR)",
+      "Kenneth Walker III (KC)",
       "RB8",
-      "vs. KC",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
+      "at LAR",
+      "",
+      "",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "10",
       "",
-      "Kenneth Walker III (KC)",
+      "Blake Corum (LAR)",
       "RB9",
-      "at LAR",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
+      "vs. KC",
+      "",
+      "",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
       "11",
       "",
-      "Ja'Marr Chase (CIN)",
-      "WR2",
-      "at CLE",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
+      "Tony Pollard (TEN)",
+      "RB10",
+      "vs. WAS",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
       "12",
       "",
       "Javonte Williams (DAL)",
-      "RB10",
+      "RB11",
       "at SEA",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
       "13",
       "",
-      "CeeDee Lamb (DAL)",
-      "WR3",
-      "at SEA",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
+      "Ja'Marr Chase (CIN)",
+      "WR2",
+      "at CLE",
+      "Coach Upside rating",
+      "Coach Bust rating",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
       "14",
       "",
-      "Tony Pollard (TEN)",
-      "RB11",
-      "vs. WAS",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
+      "Amon-Ra St. Brown (DET)",
+      "WR3",
+      "at ATL",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
       "15",
       "",
-      "Amon-Ra St. Brown (DET)",
+      "CeeDee Lamb (DAL)",
       "WR4",
-      "at ATL",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+      "at SEA",
+      "Coach Upside rating",
+      "Coach Bust rating",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "16",
@@ -143,39 +176,49 @@
       "D'Andre Swift (CHI)",
       "RB12",
       "vs. JAC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "17",
       "",
-      "Josh Jacobs (GB) Q",
+      "Zach Charbonnet (SEA)",
       "RB13",
-      "at NO",
+      "vs. DAL",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
       "18",
       "",
-      "Christian Watson (GB) Q",
-      "WR5",
+      "Josh Jacobs (GB) Q",
+      "RB14",
       "at NO",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
+      "",
+      "",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
       "19",
       "",
-      "Jacory Croskey-Merritt (WAS)",
-      "RB14",
-      "at TEN",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+      "Christian Watson (GB) Q",
+      "WR5",
+      "at NO",
+      "Coach Upside rating",
+      "Coach Bust rating",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
       "20",
       "",
-      "Zach Charbonnet (SEA)",
-      "RB15",
-      "vs. DAL",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
+      "Justin Jefferson (MIN)",
+      "WR6",
+      "vs. CAR",
+      "",
+      "",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ]
   ]
 }
