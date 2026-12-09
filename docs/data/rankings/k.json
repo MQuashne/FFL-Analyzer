@@ -1,7 +1,7 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/k.php",
-  "fetched_at": "2026-12-08T17:46:09.746262+00:00",
+  "fetched_at": "2026-12-09T03:19:54.531862+00:00",
   "headers": [
     "",
     "",
@@ -59,14 +59,14 @@
       "Jake Bates (DET)",
       "vs. TEN",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
-      "B-",
+      "B",
       "8.7"
     ],
     [
       "6",
       "",
-      "Spencer Shrader (IND)",
-      "at PHI",
+      "Cairo Santos (CHI)",
+      "at MIA",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "B-",
       "8.6"
@@ -74,8 +74,8 @@
     [
       "7",
       "",
-      "Cairo Santos (CHI)",
-      "at MIA",
+      "Spencer Shrader (IND)",
+      "at PHI",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "C+",
       "8.4"
@@ -149,7 +149,7 @@
       "Jason Sanders (NYJ)",
       "vs. DEN",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
-      "C-",
+      "C",
       "7.9"
     ],
     [
@@ -164,23 +164,14 @@
     [
       "17",
       "",
-      "Dominic Zvada (NYG)",
-      "at SEA",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
+      "Justin Tucker (KC)",
+      "at CIN",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "C-",
       "7.7"
     ],
     [
       "18",
-      "",
-      "Justin Tucker (KC)",
-      "at CIN",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
-      "C-",
-      "7.6"
-    ],
-    [
-      "19",
       "",
       "Eddy Pineiro (SF)",
       "vs. LAR",
@@ -189,20 +180,29 @@
       "7.6"
     ],
     [
-      "20",
+      "19",
       "",
       "Trey Smack (GB)",
       "vs. BUF",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "C-",
+      "7.6"
+    ],
+    [
+      "20",
+      "",
+      "Dominic Zvada (NYG)",
+      "at SEA",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "C-",
       "7.5"
     ],
     [
       "21",
       "",
-      "Cameron Dicker (LAC)",
-      "at LV",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "Ryan Fitzgerald (CAR)",
+      "vs. NO",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "D+",
       "7.2"
     ],
@@ -218,9 +218,9 @@
     [
       "23",
       "",
-      "Ryan Fitzgerald (CAR)",
-      "vs. NO",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
+      "Cameron Dicker (LAC)",
+      "at LV",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "D+",
       "7.1"
     ],
@@ -254,18 +254,18 @@
     [
       "27",
       "",
-      "Andy Borregales (NE)",
-      "vs. MIN",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
+      "Charlie Smyth (NO)",
+      "at CAR",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "D-",
       "6.3"
     ],
     [
       "28",
       "",
-      "Charlie Smyth (NO)",
-      "at CAR",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "Andy Borregales (NE)",
+      "vs. MIN",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "D-",
       "6.3"
     ],
@@ -281,11 +281,29 @@
     [
       "30",
       "",
+      "Tyler Loop (BAL) IR",
+      "vs. TB",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
+      "F",
+      "4.2"
+    ],
+    [
+      "31",
+      "",
+      "Harrison Butker (KC)",
+      "at CIN",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "F",
+      "3.6"
+    ],
+    [
+      "32",
+      "",
       "Daniel Carlson (MIA)",
       "vs. CHI",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
-      "4.2"
+      "0.0"
     ]
   ]
 }
