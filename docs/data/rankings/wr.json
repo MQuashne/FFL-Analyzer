@@ -1,17 +1,20 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/wr.php",
-  "fetched_at": "2026-12-09T20:04:50.598945+00:00",
+  "fetched_at": "2026-12-10T13:18:32.916795+00:00",
   "headers": [
     "",
     "",
     "",
     "",
+    "CONSENSUS SENTIMENT",
     "THIS WEEK",
     "RK",
     "WSIS",
     "Player Name",
     "OPP",
+    "UPSIDE (?)",
+    "BUST (?)",
     "MATCHUP (?)",
     "START/SIT",
     "PROJ. FPTS"
@@ -22,6 +25,8 @@
       "",
       "Jaxon Smith-Njigba (SEA)",
       "vs. NYG",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
       "15.1"
@@ -31,33 +36,41 @@
       "",
       "Amon-Ra St. Brown (DET)",
       "vs. TEN",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A+",
-      "13.6"
+      "13.5"
     ],
     [
       "3",
       "",
       "Ja'Marr Chase (CIN)",
       "vs. KC",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A+",
-      "11.9"
+      "12.2"
     ],
     [
       "4",
       "",
       "Justin Jefferson (MIN)",
       "at NE",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
-      "11.8"
+      "11.9"
     ],
     [
       "5",
       "",
-      "Christian Watson (GB)",
+      "Christian Watson (GB) Q",
       "vs. BUF",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
       "11.7"
@@ -65,18 +78,22 @@
     [
       "6",
       "",
-      "Matthew Golden (GB)",
-      "vs. BUF",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
+      "DeVonta Smith (PHI) Q",
+      "vs. IND",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
       "10.6"
     ],
     [
       "7",
       "",
-      "DeVonta Smith (PHI)",
-      "vs. IND",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "Matthew Golden (GB) Q",
+      "vs. BUF",
+      "",
+      "",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
       "10.6"
     ],
@@ -85,6 +102,8 @@
       "",
       "Zay Flowers (BAL)",
       "vs. TB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "A",
       "10.1"
@@ -94,6 +113,8 @@
       "",
       "Carnell Tate (TEN)",
       "at DET",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
       "10.0"
@@ -103,99 +124,121 @@
       "",
       "Nico Collins (HOU)",
       "at WAS",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
-      "9.9"
+      "10.0"
     ],
     [
       "11",
       "",
-      "Mike Evans (SF)",
+      "Mike Evans (SF) Q",
       "vs. LAR",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
-      "9.8"
+      "10.0"
     ],
     [
       "12",
       "",
       "Drake London (ATL)",
       "at CLE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
-      "9.8"
+      "9.9"
     ],
     [
       "13",
       "",
       "Tetairoa McMillan (CAR)",
       "vs. NO",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "A",
-      "9.3"
+      "9.8"
     ],
     [
       "14",
       "",
-      "Chris Olave (NO)",
-      "at CAR",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
+      "Jameson Williams (DET)",
+      "vs. TEN",
+      "",
+      "",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A-",
-      "9.3"
+      "9.4"
     ],
     [
       "15",
       "",
-      "Jameson Williams (DET)",
-      "vs. TEN",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
+      "Chris Olave (NO)",
+      "at CAR",
+      "",
+      "",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A-",
-      "9.2"
+      "9.3"
     ],
     [
       "16",
       "",
       "Rome Odunze (CHI)",
       "at MIA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A-",
-      "8.9"
+      "9.3"
     ],
     [
       "17",
       "",
-      "Malik Nabers (NYG)",
-      "at SEA",
+      "Luther Burden III (CHI)",
+      "at MIA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A-",
-      "8.8"
+      "8.9"
     ],
     [
       "18",
       "",
       "DJ Moore (BUF)",
       "at GB",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A-",
-      "8.7"
+      "8.9"
     ],
     [
       "19",
       "",
-      "Luther Burden III (CHI)",
-      "at MIA",
+      "Malik Nabers (NYG) Q",
+      "at SEA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A-",
-      "8.5"
+      "8.6"
     ],
     [
       "20",
       "",
       "Ladd McConkey (LAC)",
       "at LV",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "B+",
-      "8.5"
+      "8.4"
     ]
   ]
 }
