@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T13:19:07.162733+00:00",
+  "fetched_at": "2026-12-11T08:57:54.379625+00:00",
   "teams": [
     {
       "team_id": 1,
@@ -122,8 +122,8 @@
           ],
           "pro_team": "PHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 95.96,
-          "percent_started": 70.28,
+          "percent_owned": 96.1,
+          "percent_started": 73.66,
           "projected_total_points": 53.86,
           "total_points": 96.7
         },
@@ -141,8 +141,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 97.13,
-          "percent_started": 56.43,
+          "percent_owned": 96.79,
+          "percent_started": 51.21,
           "projected_total_points": 58.5,
           "total_points": 183.3
         },
@@ -161,8 +161,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "ACTIVE",
-          "percent_owned": 91.29,
-          "percent_started": 52.37,
+          "percent_owned": 91.31,
+          "percent_started": 52.12,
           "projected_total_points": 57.07,
           "total_points": 112.9
         },
@@ -181,8 +181,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.85,
-          "percent_started": 60.79,
+          "percent_owned": 91.27,
+          "percent_started": 63.27,
           "projected_total_points": 61.57,
           "total_points": 153.9
         },
@@ -202,8 +202,8 @@
           ],
           "pro_team": "TEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.93,
-          "percent_started": 64.44,
+          "percent_owned": 91.83,
+          "percent_started": 68.96,
           "projected_total_points": 74.81,
           "total_points": 143.9
         },
@@ -222,8 +222,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 97.43,
-          "percent_started": 75.85,
+          "percent_owned": 97.47,
+          "percent_started": 76.66,
           "projected_total_points": 74.3,
           "total_points": 220.4
         },
@@ -239,9 +239,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.41,
-          "percent_started": 54.81,
-          "projected_total_points": 91.28,
+          "percent_owned": 94.1,
+          "percent_started": 50.44,
+          "projected_total_points": 91.27,
           "total_points": 213.68
         },
         {
@@ -260,8 +260,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 75.74,
-          "percent_started": 36.4,
+          "percent_owned": 76.35,
+          "percent_started": 36.94,
           "projected_total_points": 56.7,
           "total_points": 128.8
         },
@@ -278,10 +278,10 @@
             "IR"
           ],
           "pro_team": "JAX",
-          "injury_status": "QUESTIONABLE",
-          "percent_owned": 43.48,
-          "percent_started": 8.95,
-          "projected_total_points": 38.8,
+          "injury_status": "ACTIVE",
+          "percent_owned": 43.39,
+          "percent_started": 10.43,
+          "projected_total_points": 38.85,
           "total_points": 95.9
         },
         {
@@ -295,8 +295,8 @@
           ],
           "pro_team": "JAX",
           "injury_status": "NORMAL",
-          "percent_owned": 68.07,
-          "percent_started": 50.72,
+          "percent_owned": 69.84,
+          "percent_started": 53.79,
           "projected_total_points": 33.04,
           "total_points": 78.0
         },
@@ -316,8 +316,8 @@
           ],
           "pro_team": "NO",
           "injury_status": "ACTIVE",
-          "percent_owned": 52.52,
-          "percent_started": 8.54,
+          "percent_owned": 51.32,
+          "percent_started": 7.4,
           "projected_total_points": 37.99,
           "total_points": 38.6
         },
@@ -335,8 +335,8 @@
           ],
           "pro_team": "BAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 39.98,
-          "percent_started": 10.2,
+          "percent_owned": 42.34,
+          "percent_started": 14.1,
           "projected_total_points": 49.35,
           "total_points": 102.0
         },
@@ -351,8 +351,8 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 74.41,
-          "percent_started": 68.77,
+          "percent_owned": 78.44,
+          "percent_started": 73.76,
           "projected_total_points": 49.51,
           "total_points": 109.0
         },
@@ -370,27 +370,10 @@
           ],
           "pro_team": "NYG",
           "injury_status": "ACTIVE",
-          "percent_owned": 31.19,
-          "percent_started": 11.03,
+          "percent_owned": 28.49,
+          "percent_started": 6.76,
           "projected_total_points": 14.59,
           "total_points": 55.8
-        },
-        {
-          "name": "Shedeur Sanders",
-          "playerId": 4432762,
-          "position": "QB",
-          "eligible_slots": [
-            "QB",
-            "OP",
-            "BE",
-            "IR"
-          ],
-          "pro_team": "CLE",
-          "injury_status": "ACTIVE",
-          "percent_owned": 21.58,
-          "percent_started": 11.32,
-          "projected_total_points": 76.75,
-          "total_points": 44.62
         },
         {
           "name": "Fernando Mendoza",
@@ -405,10 +388,27 @@
           ],
           "pro_team": "LV",
           "injury_status": "ACTIVE",
-          "percent_owned": 40.02,
-          "percent_started": 17.56,
-          "projected_total_points": 81.56,
+          "percent_owned": 44.2,
+          "percent_started": 23.88,
+          "projected_total_points": 81.58,
           "total_points": 50.98
+        },
+        {
+          "name": "Cam Ward",
+          "playerId": 4688380,
+          "position": "QB",
+          "eligible_slots": [
+            "QB",
+            "OP",
+            "BE",
+            "IR"
+          ],
+          "pro_team": "TEN",
+          "injury_status": "ACTIVE",
+          "percent_owned": 52.09,
+          "percent_started": 34.18,
+          "projected_total_points": 85.0,
+          "total_points": 192.4
         }
       ]
     },
@@ -534,8 +534,8 @@
           ],
           "pro_team": "SEA",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.91,
-          "percent_started": 97.56,
+          "percent_owned": 99.92,
+          "percent_started": 97.83,
           "projected_total_points": 98.16,
           "total_points": 295.16
         },
@@ -554,7 +554,7 @@
           "pro_team": "KC",
           "injury_status": "ACTIVE",
           "percent_owned": 99.87,
-          "percent_started": 87.27,
+          "percent_started": 90.55,
           "projected_total_points": 116.32,
           "total_points": 215.4
         },
@@ -573,8 +573,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 98.95,
-          "percent_started": 76.64,
+          "percent_owned": 98.88,
+          "percent_started": 74.88,
           "projected_total_points": 75.85,
           "total_points": 172.1
         },
@@ -593,8 +593,8 @@
           ],
           "pro_team": "LAC",
           "injury_status": "ACTIVE",
-          "percent_owned": 86.47,
-          "percent_started": 49.63,
+          "percent_owned": 86.97,
+          "percent_started": 51.8,
           "projected_total_points": 56.34,
           "total_points": 95.3
         },
@@ -613,9 +613,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 96.06,
-          "percent_started": 36.34,
-          "projected_total_points": 78.47,
+          "percent_owned": 96.15,
+          "percent_started": 44.28,
+          "projected_total_points": 78.61,
           "total_points": 156.1
         },
         {
@@ -632,8 +632,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "ACTIVE",
-          "percent_owned": 86.36,
-          "percent_started": 49.01,
+          "percent_owned": 86.08,
+          "percent_started": 47.78,
           "projected_total_points": 40.48,
           "total_points": 100.4
         },
@@ -649,9 +649,9 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.56,
-          "percent_started": 55.97,
-          "projected_total_points": 94.79,
+          "percent_owned": 94.59,
+          "percent_started": 57.24,
+          "projected_total_points": 94.8,
           "total_points": 222.72
         },
         {
@@ -668,8 +668,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 65.1,
-          "percent_started": 17.47,
+          "percent_owned": 67.58,
+          "percent_started": 22.24,
           "projected_total_points": 54.94,
           "total_points": 85.0
         },
@@ -687,8 +687,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.3,
-          "percent_started": 67.79,
+          "percent_owned": 90.95,
+          "percent_started": 70.36,
           "projected_total_points": 87.25,
           "total_points": 157.0
         },
@@ -706,9 +706,9 @@
           ],
           "pro_team": "HOU",
           "injury_status": "ACTIVE",
-          "percent_owned": 63.45,
-          "percent_started": 14.98,
-          "projected_total_points": 54.69,
+          "percent_owned": 65.59,
+          "percent_started": 18.87,
+          "projected_total_points": 54.16,
           "total_points": 95.1
         },
         {
@@ -723,8 +723,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "ACTIVE",
-          "percent_owned": 88.03,
-          "percent_started": 39.05,
+          "percent_owned": 87.92,
+          "percent_started": 37.46,
           "projected_total_points": 83.59,
           "total_points": 228.2
         },
@@ -739,8 +739,8 @@
           ],
           "pro_team": "HOU",
           "injury_status": "NORMAL",
-          "percent_owned": 77.45,
-          "percent_started": 57.58,
+          "percent_owned": 76.33,
+          "percent_started": 55.49,
           "projected_total_points": 28.9,
           "total_points": 66.0
         },
@@ -758,8 +758,8 @@
           ],
           "pro_team": "CIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 36.74,
-          "percent_started": 18.74,
+          "percent_owned": 35.69,
+          "percent_started": 16.32,
           "projected_total_points": 34.71,
           "total_points": 99.1
         },
@@ -774,8 +774,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 13.53,
-          "percent_started": 10.8,
+          "percent_owned": 13.36,
+          "percent_started": 10.52,
           "projected_total_points": 43.83,
           "total_points": 96.0
         },
@@ -793,8 +793,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 43.41,
-          "percent_started": 4.23,
+          "percent_owned": 42.21,
+          "percent_started": 3.84,
           "projected_total_points": 0.0,
           "total_points": 79.8
         },
@@ -809,8 +809,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "NORMAL",
-          "percent_owned": 61.59,
-          "percent_started": 48.08,
+          "percent_owned": 60.26,
+          "percent_started": 45.69,
           "projected_total_points": 30.76,
           "total_points": 99.0
         }
@@ -937,8 +937,8 @@
           ],
           "pro_team": "ATL",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.89,
-          "percent_started": 96.78,
+          "percent_owned": 99.9,
+          "percent_started": 97.0,
           "projected_total_points": 98.24,
           "total_points": 239.2
         },
@@ -957,7 +957,7 @@
           "pro_team": "ARI",
           "injury_status": "ACTIVE",
           "percent_owned": 99.78,
-          "percent_started": 54.81,
+          "percent_started": 37.36,
           "projected_total_points": 56.95,
           "total_points": 218.4
         },
@@ -975,9 +975,9 @@
           ],
           "pro_team": "LV",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 99.78,
-          "percent_started": 59.52,
-          "projected_total_points": 75.02,
+          "percent_owned": 99.81,
+          "percent_started": 71.27,
+          "projected_total_points": 75.03,
           "total_points": 149.8
         },
         {
@@ -994,9 +994,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 94.29,
-          "percent_started": 35.09,
-          "projected_total_points": 78.48,
+          "percent_owned": 94.15,
+          "percent_started": 28.9,
+          "projected_total_points": 65.07,
           "total_points": 155.8
         },
         {
@@ -1014,8 +1014,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 81.96,
-          "percent_started": 29.74,
+          "percent_owned": 81.71,
+          "percent_started": 28.64,
           "projected_total_points": 47.92,
           "total_points": 112.0
         },
@@ -1034,8 +1034,8 @@
           ],
           "pro_team": "SF",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 93.45,
-          "percent_started": 65.17,
+          "percent_owned": 93.47,
+          "percent_started": 64.6,
           "projected_total_points": 75.19,
           "total_points": 127.2
         },
@@ -1053,8 +1053,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 60.27,
-          "percent_started": 12.74,
+          "percent_owned": 59.28,
+          "percent_started": 10.56,
           "projected_total_points": 40.78,
           "total_points": 64.1
         },
@@ -1073,8 +1073,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 34.05,
-          "percent_started": 4.53,
+          "percent_owned": 33.75,
+          "percent_started": 4.03,
           "projected_total_points": 38.02,
           "total_points": 76.5
         },
@@ -1092,8 +1092,8 @@
           ],
           "pro_team": "WSH",
           "injury_status": "ACTIVE",
-          "percent_owned": 74.13,
-          "percent_started": 31.94,
+          "percent_owned": 74.28,
+          "percent_started": 30.34,
           "projected_total_points": 55.5,
           "total_points": 88.2
         },
@@ -1111,9 +1111,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 51.57,
-          "percent_started": 15.86,
-          "projected_total_points": 25.57,
+          "percent_owned": 48.9,
+          "percent_started": 11.44,
+          "projected_total_points": 29.24,
           "total_points": 85.0
         },
         {
@@ -1127,8 +1127,8 @@
           ],
           "pro_team": "SEA",
           "injury_status": "NORMAL",
-          "percent_owned": 89.9,
-          "percent_started": 64.21,
+          "percent_owned": 91.72,
+          "percent_started": 71.44,
           "projected_total_points": 38.35,
           "total_points": 105.0
         },
@@ -1144,8 +1144,8 @@
           ],
           "pro_team": "SEA",
           "injury_status": "ACTIVE",
-          "percent_owned": 43.99,
-          "percent_started": 18.46,
+          "percent_owned": 41.41,
+          "percent_started": 14.04,
           "projected_total_points": 60.52,
           "total_points": 113.64
         },
@@ -1164,9 +1164,9 @@
           ],
           "pro_team": "HOU",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 45.8,
-          "percent_started": 7.68,
-          "projected_total_points": 40.77,
+          "percent_owned": 44.86,
+          "percent_started": 6.6,
+          "projected_total_points": 41.51,
           "total_points": 53.7
         },
         {
@@ -1180,8 +1180,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "NORMAL",
-          "percent_owned": 17.82,
-          "percent_started": 13.88,
+          "percent_owned": 21.82,
+          "percent_started": 18.16,
           "projected_total_points": 24.24,
           "total_points": 48.0
         },
@@ -1196,8 +1196,8 @@
           ],
           "pro_team": "LAC",
           "injury_status": "ACTIVE",
-          "percent_owned": 57.01,
-          "percent_started": 47.88,
+          "percent_owned": 58.56,
+          "percent_started": 50.45,
           "projected_total_points": 46.86,
           "total_points": 98.0
         },
@@ -1213,8 +1213,8 @@
           ],
           "pro_team": "PHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 44.06,
-          "percent_started": 24.65,
+          "percent_owned": 44.66,
+          "percent_started": 24.79,
           "projected_total_points": 74.95,
           "total_points": 60.04
         }
@@ -1342,8 +1342,8 @@
           "pro_team": "DET",
           "injury_status": "QUESTIONABLE",
           "percent_owned": 99.94,
-          "percent_started": 97.42,
-          "projected_total_points": 130.35,
+          "percent_started": 96.2,
+          "projected_total_points": 126.88,
           "total_points": 352.9
         },
         {
@@ -1361,9 +1361,9 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.87,
-          "percent_started": 54.38,
-          "projected_total_points": 53.78,
+          "percent_owned": 93.71,
+          "percent_started": 53.3,
+          "projected_total_points": 53.79,
           "total_points": 103.8
         },
         {
@@ -1378,8 +1378,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.89,
-          "percent_started": 91.47,
+          "percent_owned": 99.9,
+          "percent_started": 90.6,
           "projected_total_points": 98.73,
           "total_points": 260.4
         },
@@ -1397,8 +1397,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.18,
-          "percent_started": 93.69,
+          "percent_owned": 99.22,
+          "percent_started": 93.91,
           "projected_total_points": 102.03,
           "total_points": 228.6
         },
@@ -1417,9 +1417,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.22,
-          "percent_started": 69.34,
-          "projected_total_points": 62.26,
+          "percent_owned": 93.34,
+          "percent_started": 70.24,
+          "projected_total_points": 62.31,
           "total_points": 151.4
         },
         {
@@ -1436,8 +1436,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.58,
-          "percent_started": 65.16,
+          "percent_owned": 94.49,
+          "percent_started": 63.55,
           "projected_total_points": 73.98,
           "total_points": 172.1
         },
@@ -1456,7 +1456,7 @@
           ],
           "pro_team": "IND",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 33.85,
+          "percent_owned": 33.55,
           "percent_started": 0.51,
           "projected_total_points": 0.0,
           "total_points": 12.2
@@ -1475,8 +1475,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 77.02,
-          "percent_started": 34.98,
+          "percent_owned": 77.62,
+          "percent_started": 35.84,
           "projected_total_points": 38.49,
           "total_points": 110.1
         },
@@ -1492,8 +1492,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 73.19,
-          "percent_started": 34.16,
+          "percent_owned": 74.38,
+          "percent_started": 38.11,
           "projected_total_points": 80.73,
           "total_points": 211.0
         },
@@ -1513,8 +1513,8 @@
           ],
           "pro_team": "PHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 45.12,
-          "percent_started": 8.33,
+          "percent_owned": 44.57,
+          "percent_started": 7.44,
           "projected_total_points": 37.12,
           "total_points": 96.2
         },
@@ -1533,10 +1533,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 65.05,
-          "percent_started": 13.57,
-          "projected_total_points": 48.21,
-          "total_points": 60.0
+          "percent_owned": 65.3,
+          "percent_started": 14.58,
+          "projected_total_points": 48.2,
+          "total_points": 70.0
         },
         {
           "name": "Germie Bernard",
@@ -1554,8 +1554,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "ACTIVE",
-          "percent_owned": 29.05,
-          "percent_started": 4.25,
+          "percent_owned": 28.21,
+          "percent_started": 3.77,
           "projected_total_points": 34.02,
           "total_points": 85.9
         },
@@ -1570,8 +1570,8 @@
           ],
           "pro_team": "CIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 24.5,
-          "percent_started": 20.21,
+          "percent_owned": 24.02,
+          "percent_started": 19.56,
           "projected_total_points": 39.31,
           "total_points": 107.0
         },
@@ -1591,8 +1591,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 26.04,
-          "percent_started": 1.16,
+          "percent_owned": 25.69,
+          "percent_started": 1.59,
           "projected_total_points": 41.16,
           "total_points": 62.6
         },
@@ -1611,8 +1611,8 @@
           ],
           "pro_team": "LV",
           "injury_status": "ACTIVE",
-          "percent_owned": 13.36,
-          "percent_started": 1.43,
+          "percent_owned": 13.47,
+          "percent_started": 1.81,
           "projected_total_points": 33.9,
           "total_points": 47.4
         },
@@ -1630,8 +1630,8 @@
           ],
           "pro_team": "WSH",
           "injury_status": "ACTIVE",
-          "percent_owned": 64.56,
-          "percent_started": 39.06,
+          "percent_owned": 63.8,
+          "percent_started": 37.02,
           "projected_total_points": 43.24,
           "total_points": 71.9
         },
@@ -1646,10 +1646,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "NORMAL",
-          "percent_owned": 91.11,
-          "percent_started": 80.76,
-          "projected_total_points": 30.07,
-          "total_points": 129.0
+          "percent_owned": 91.65,
+          "percent_started": 81.92,
+          "projected_total_points": 30.01,
+          "total_points": 142.0
         }
       ]
     },
@@ -1775,9 +1775,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.91,
-          "percent_started": 98.35,
-          "projected_total_points": 91.94,
+          "percent_owned": 99.92,
+          "percent_started": 98.43,
+          "projected_total_points": 92.0,
           "total_points": 231.8
         },
         {
@@ -1794,9 +1794,9 @@
           ],
           "pro_team": "LV",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.47,
-          "percent_started": 62.63,
-          "projected_total_points": 78.28,
+          "percent_owned": 98.56,
+          "percent_started": 75.28,
+          "projected_total_points": 78.29,
           "total_points": 191.4
         },
         {
@@ -1813,8 +1813,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.83,
-          "percent_started": 39.88,
+          "percent_owned": 93.87,
+          "percent_started": 48.37,
           "projected_total_points": 65.8,
           "total_points": 90.3
         },
@@ -1833,8 +1833,8 @@
           ],
           "pro_team": "BAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.26,
-          "percent_started": 57.93,
+          "percent_owned": 98.32,
+          "percent_started": 69.93,
           "projected_total_points": 68.49,
           "total_points": 177.3
         },
@@ -1853,9 +1853,9 @@
           ],
           "pro_team": "HOU",
           "injury_status": "ACTIVE",
-          "percent_owned": 50.63,
-          "percent_started": 7.78,
-          "projected_total_points": 44.27,
+          "percent_owned": 52.09,
+          "percent_started": 9.36,
+          "projected_total_points": 45.08,
           "total_points": 62.6
         },
         {
@@ -1873,8 +1873,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 69.85,
-          "percent_started": 28.84,
+          "percent_owned": 70.43,
+          "percent_started": 28.94,
           "projected_total_points": 52.25,
           "total_points": 125.3
         },
@@ -1893,10 +1893,10 @@
           ],
           "pro_team": "NE",
           "injury_status": "ACTIVE",
-          "percent_owned": 36.65,
-          "percent_started": 3.18,
-          "projected_total_points": 46.81,
-          "total_points": 62.0
+          "percent_owned": 36.8,
+          "percent_started": 3.77,
+          "projected_total_points": 46.8,
+          "total_points": 71.4
         },
         {
           "name": "Braelon Allen",
@@ -1912,8 +1912,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 59.45,
-          "percent_started": 8.21,
+          "percent_owned": 59.68,
+          "percent_started": 10.5,
           "projected_total_points": 48.04,
           "total_points": 128.4
         },
@@ -1931,8 +1931,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "ACTIVE",
-          "percent_owned": 37.86,
-          "percent_started": 11.72,
+          "percent_owned": 38.1,
+          "percent_started": 12.03,
           "projected_total_points": 36.92,
           "total_points": 113.4
         },
@@ -1950,8 +1950,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 7.52,
-          "percent_started": 2.25,
+          "percent_owned": 7.55,
+          "percent_started": 2.31,
           "projected_total_points": 31.06,
           "total_points": 77.1
         },
@@ -1966,9 +1966,9 @@
           ],
           "pro_team": "SF",
           "injury_status": "NORMAL",
-          "percent_owned": 69.78,
-          "percent_started": 50.37,
-          "projected_total_points": 36.61,
+          "percent_owned": 69.19,
+          "percent_started": 47.75,
+          "projected_total_points": 36.63,
           "total_points": 104.0
         },
         {
@@ -1982,8 +1982,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "ACTIVE",
-          "percent_owned": 61.83,
-          "percent_started": 50.52,
+          "percent_owned": 61.06,
+          "percent_started": 49.09,
           "projected_total_points": 47.78,
           "total_points": 112.0
         },
@@ -1998,8 +1998,8 @@
           ],
           "pro_team": "HOU",
           "injury_status": "ACTIVE",
-          "percent_owned": 89.42,
-          "percent_started": 79.04,
+          "percent_owned": 89.69,
+          "percent_started": 80.1,
           "projected_total_points": 51.45,
           "total_points": 125.0
         },
@@ -2019,8 +2019,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "ACTIVE",
-          "percent_owned": 44.46,
-          "percent_started": 15.23,
+          "percent_owned": 43.25,
+          "percent_started": 12.51,
           "projected_total_points": 52.32,
           "total_points": 95.9
         },
@@ -2036,8 +2036,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "ACTIVE",
-          "percent_owned": 29.28,
-          "percent_started": 11.2,
+          "percent_owned": 29.05,
+          "percent_started": 10.56,
           "projected_total_points": 71.2,
           "total_points": 104.24
         },
@@ -2055,9 +2055,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 8.53,
-          "percent_started": 3.24,
-          "projected_total_points": 3.18,
+          "percent_owned": 8.87,
+          "percent_started": 2.93,
+          "projected_total_points": 11.47,
           "total_points": 28.4
         },
         {
@@ -2074,8 +2074,8 @@
           ],
           "pro_team": "TB",
           "injury_status": "ACTIVE",
-          "percent_owned": 3.05,
-          "percent_started": 0.86,
+          "percent_owned": 2.67,
+          "percent_started": 0.47,
           "projected_total_points": 0.18,
           "total_points": 21.9
         }
@@ -2204,7 +2204,7 @@
           "pro_team": "CIN",
           "injury_status": "ACTIVE",
           "percent_owned": 99.92,
-          "percent_started": 98.42,
+          "percent_started": 98.45,
           "projected_total_points": 107.89,
           "total_points": 233.6
         },
@@ -2223,8 +2223,8 @@
           ],
           "pro_team": "NE",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 67.12,
-          "percent_started": 9.42,
+          "percent_owned": 66.55,
+          "percent_started": 9.35,
           "projected_total_points": 0.0,
           "total_points": 23.8
         },
@@ -2243,9 +2243,9 @@
           ],
           "pro_team": "HOU",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.89,
-          "percent_started": 86.84,
-          "projected_total_points": 70.89,
+          "percent_owned": 98.91,
+          "percent_started": 87.28,
+          "projected_total_points": 71.13,
           "total_points": 151.5
         },
         {
@@ -2262,8 +2262,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 97.5,
-          "percent_started": 82.49,
+          "percent_owned": 97.49,
+          "percent_started": 80.61,
           "projected_total_points": 72.18,
           "total_points": 198.4
         },
@@ -2281,8 +2281,8 @@
           ],
           "pro_team": "IND",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.55,
-          "percent_started": 41.72,
+          "percent_owned": 91.15,
+          "percent_started": 48.53,
           "projected_total_points": 42.9,
           "total_points": 102.0
         },
@@ -2298,8 +2298,8 @@
           ],
           "pro_team": "DAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.9,
-          "percent_started": 38.52,
+          "percent_owned": 94.69,
+          "percent_started": 25.93,
           "projected_total_points": 75.59,
           "total_points": 271.12
         },
@@ -2315,8 +2315,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 91.7,
-          "percent_started": 56.29,
+          "percent_owned": 92.34,
+          "percent_started": 60.79,
           "projected_total_points": 87.62,
           "total_points": 171.14
         },
@@ -2334,8 +2334,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.75,
-          "percent_started": 90.92,
+          "percent_owned": 98.84,
+          "percent_started": 91.23,
           "projected_total_points": 104.47,
           "total_points": 264.0
         },
@@ -2354,8 +2354,8 @@
           ],
           "pro_team": "LAC",
           "injury_status": "ACTIVE",
-          "percent_owned": 20.06,
-          "percent_started": 1.94,
+          "percent_owned": 19.93,
+          "percent_started": 1.92,
           "projected_total_points": 28.59,
           "total_points": 56.5
         },
@@ -2373,8 +2373,8 @@
           ],
           "pro_team": "NO",
           "injury_status": "ACTIVE",
-          "percent_owned": 24.5,
-          "percent_started": 5.02,
+          "percent_owned": 23.93,
+          "percent_started": 4.7,
           "projected_total_points": 22.43,
           "total_points": 85.0
         },
@@ -2393,8 +2393,8 @@
           ],
           "pro_team": "BAL",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 5.89,
-          "percent_started": 0.55,
+          "percent_owned": 5.81,
+          "percent_started": 0.56,
           "projected_total_points": 24.31,
           "total_points": 77.3
         },
@@ -2412,8 +2412,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "ACTIVE",
-          "percent_owned": 21.85,
-          "percent_started": 2.25,
+          "percent_owned": 21.38,
+          "percent_started": 2.19,
           "projected_total_points": 0.0,
           "total_points": 61.3
         },
@@ -2428,8 +2428,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.62,
-          "percent_started": 86.53,
+          "percent_owned": 90.67,
+          "percent_started": 85.95,
           "projected_total_points": 51.15,
           "total_points": 133.0
         },
@@ -2447,8 +2447,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "ACTIVE",
-          "percent_owned": 33.0,
-          "percent_started": 11.36,
+          "percent_owned": 33.54,
+          "percent_started": 10.87,
           "projected_total_points": 43.1,
           "total_points": 55.3
         },
@@ -2467,8 +2467,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 83.36,
-          "percent_started": 15.63,
+          "percent_owned": 81.88,
+          "percent_started": 12.5,
           "projected_total_points": 33.62,
           "total_points": 145.8
         },
@@ -2483,9 +2483,9 @@
           ],
           "pro_team": "LAC",
           "injury_status": "NORMAL",
-          "percent_owned": 13.25,
-          "percent_started": 9.73,
-          "projected_total_points": 16.74,
+          "percent_owned": 12.87,
+          "percent_started": 9.38,
+          "projected_total_points": 16.69,
           "total_points": 41.0
         }
       ]
@@ -2612,7 +2612,7 @@
           "pro_team": "SF",
           "injury_status": "ACTIVE",
           "percent_owned": 99.91,
-          "percent_started": 98.24,
+          "percent_started": 98.26,
           "projected_total_points": 102.88,
           "total_points": 271.1
         },
@@ -2632,7 +2632,7 @@
           "pro_team": "NO",
           "injury_status": "ACTIVE",
           "percent_owned": 98.9,
-          "percent_started": 86.77,
+          "percent_started": 86.22,
           "projected_total_points": 67.96,
           "total_points": 188.4
         },
@@ -2650,8 +2650,8 @@
           ],
           "pro_team": "DAL",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 99.06,
-          "percent_started": 44.82,
+          "percent_owned": 98.95,
+          "percent_started": 29.43,
           "projected_total_points": 68.46,
           "total_points": 232.3
         },
@@ -2669,8 +2669,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "OUT",
-          "percent_owned": 86.46,
-          "percent_started": 20.5,
+          "percent_owned": 85.75,
+          "percent_started": 19.37,
           "projected_total_points": 29.09,
           "total_points": 94.7
         },
@@ -2689,8 +2689,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.39,
-          "percent_started": 65.05,
+          "percent_owned": 93.33,
+          "percent_started": 63.32,
           "projected_total_points": 61.62,
           "total_points": 113.0
         },
@@ -2708,10 +2708,10 @@
           ],
           "pro_team": "NE",
           "injury_status": "ACTIVE",
-          "percent_owned": 91.86,
-          "percent_started": 69.34,
+          "percent_owned": 92.06,
+          "percent_started": 70.24,
           "projected_total_points": 83.79,
-          "total_points": 172.8
+          "total_points": 180.3
         },
         {
           "name": "Jakobi Meyers",
@@ -2727,10 +2727,10 @@
             "IR"
           ],
           "pro_team": "JAX",
-          "injury_status": "ACTIVE",
-          "percent_owned": 81.59,
-          "percent_started": 34.29,
-          "projected_total_points": 52.33,
+          "injury_status": "QUESTIONABLE",
+          "percent_owned": 81.25,
+          "percent_started": 28.77,
+          "projected_total_points": 52.42,
           "total_points": 123.8
         },
         {
@@ -2747,8 +2747,8 @@
           ],
           "pro_team": "WSH",
           "injury_status": "ACTIVE",
-          "percent_owned": 43.73,
-          "percent_started": 6.05,
+          "percent_owned": 42.5,
+          "percent_started": 5.37,
           "projected_total_points": 11.93,
           "total_points": 78.5
         },
@@ -2763,8 +2763,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "NORMAL",
-          "percent_owned": 67.97,
-          "percent_started": 31.62,
+          "percent_owned": 66.48,
+          "percent_started": 29.1,
           "projected_total_points": 37.15,
           "total_points": 80.0
         },
@@ -2783,8 +2783,8 @@
           ],
           "pro_team": "LV",
           "injury_status": "ACTIVE",
-          "percent_owned": 39.27,
-          "percent_started": 4.4,
+          "percent_owned": 38.82,
+          "percent_started": 5.3,
           "projected_total_points": 39.09,
           "total_points": 121.6
         },
@@ -2804,8 +2804,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 68.38,
-          "percent_started": 14.47,
+          "percent_owned": 68.44,
+          "percent_started": 16.15,
           "projected_total_points": 53.48,
           "total_points": 108.2
         },
@@ -2821,8 +2821,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "ACTIVE",
-          "percent_owned": 29.29,
-          "percent_started": 10.84,
+          "percent_owned": 28.47,
+          "percent_started": 9.34,
           "projected_total_points": 80.83,
           "total_points": 91.96
         },
@@ -2837,8 +2837,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 31.28,
-          "percent_started": 23.64,
+          "percent_owned": 38.12,
+          "percent_started": 32.33,
           "projected_total_points": 54.33,
           "total_points": 122.0
         },
@@ -2853,8 +2853,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "NORMAL",
-          "percent_owned": 75.35,
-          "percent_started": 60.26,
+          "percent_owned": 80.2,
+          "percent_started": 70.16,
           "projected_total_points": 28.16,
           "total_points": 95.0
         },
@@ -2870,8 +2870,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 14.33,
-          "percent_started": 2.4,
+          "percent_owned": 14.15,
+          "percent_started": 2.77,
           "projected_total_points": 75.11,
           "total_points": 169.4
         },
@@ -2889,9 +2889,9 @@
           ],
           "pro_team": "SEA",
           "injury_status": "ACTIVE",
-          "percent_owned": 56.73,
-          "percent_started": 41.18,
-          "projected_total_points": 41.38,
+          "percent_owned": 60.11,
+          "percent_started": 43.17,
+          "projected_total_points": 41.37,
           "total_points": 89.9
         }
       ]
@@ -3017,8 +3017,8 @@
           ],
           "pro_team": "BUF",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.89,
-          "percent_started": 97.16,
+          "percent_owned": 99.9,
+          "percent_started": 97.35,
           "projected_total_points": 87.7,
           "total_points": 221.1
         },
@@ -3036,8 +3036,8 @@
           ],
           "pro_team": "LAC",
           "injury_status": "ACTIVE",
-          "percent_owned": 92.83,
-          "percent_started": 73.09,
+          "percent_owned": 93.08,
+          "percent_started": 74.76,
           "projected_total_points": 59.08,
           "total_points": 120.8
         },
@@ -3055,8 +3055,8 @@
           ],
           "pro_team": "NO",
           "injury_status": "ACTIVE",
-          "percent_owned": 87.65,
-          "percent_started": 53.24,
+          "percent_owned": 87.95,
+          "percent_started": 53.99,
           "projected_total_points": 59.13,
           "total_points": 70.2
         },
@@ -3075,8 +3075,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 97.97,
-          "percent_started": 85.19,
+          "percent_owned": 98.06,
+          "percent_started": 86.74,
           "projected_total_points": 71.7,
           "total_points": 186.2
         },
@@ -3095,8 +3095,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.21,
-          "percent_started": 58.36,
+          "percent_owned": 93.18,
+          "percent_started": 58.27,
           "projected_total_points": 60.33,
           "total_points": 155.6
         },
@@ -3111,9 +3111,9 @@
             "IR"
           ],
           "pro_team": "CIN",
-          "injury_status": "QUESTIONABLE",
+          "injury_status": "ACTIVE",
           "percent_owned": 99.49,
-          "percent_started": 84.28,
+          "percent_started": 82.49,
           "projected_total_points": 106.29,
           "total_points": 281.58
         },
@@ -3131,8 +3131,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 91.85,
-          "percent_started": 56.63,
+          "percent_owned": 91.98,
+          "percent_started": 57.84,
           "projected_total_points": 80.22,
           "total_points": 54.5
         },
@@ -3150,8 +3150,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 95.33,
-          "percent_started": 77.52,
+          "percent_owned": 95.54,
+          "percent_started": 77.3,
           "projected_total_points": 56.11,
           "total_points": 147.2
         },
@@ -3169,8 +3169,8 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 42.15,
-          "percent_started": 4.24,
+          "percent_owned": 41.47,
+          "percent_started": 4.15,
           "projected_total_points": 0.0,
           "total_points": 62.5
         },
@@ -3188,8 +3188,8 @@
           ],
           "pro_team": "CHI",
           "injury_status": "ACTIVE",
-          "percent_owned": 75.26,
-          "percent_started": 23.0,
+          "percent_owned": 75.71,
+          "percent_started": 24.45,
           "projected_total_points": 46.77,
           "total_points": 84.8
         },
@@ -3208,8 +3208,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 81.61,
-          "percent_started": 34.69,
+          "percent_owned": 81.79,
+          "percent_started": 34.44,
           "projected_total_points": 53.74,
           "total_points": 125.2
         },
@@ -3227,10 +3227,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 92.15,
-          "percent_started": 69.95,
-          "projected_total_points": 57.33,
-          "total_points": 126.4
+          "percent_owned": 92.52,
+          "percent_started": 70.05,
+          "projected_total_points": 57.32,
+          "total_points": 136.2
         },
         {
           "name": "Broncos D/ST",
@@ -3243,8 +3243,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "NORMAL",
-          "percent_owned": 90.23,
-          "percent_started": 75.14,
+          "percent_owned": 89.36,
+          "percent_started": 72.53,
           "projected_total_points": 35.63,
           "total_points": 86.0
         },
@@ -3259,8 +3259,8 @@
           ],
           "pro_team": "SEA",
           "injury_status": "ACTIVE",
-          "percent_owned": 54.83,
-          "percent_started": 39.27,
+          "percent_owned": 54.53,
+          "percent_started": 39.23,
           "projected_total_points": 42.48,
           "total_points": 96.0
         },
@@ -3279,8 +3279,8 @@
           ],
           "pro_team": "SF",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 82.74,
-          "percent_started": 22.49,
+          "percent_owned": 82.94,
+          "percent_started": 25.54,
           "projected_total_points": 65.09,
           "total_points": 110.9
         },
@@ -3299,10 +3299,10 @@
           ],
           "pro_team": "NE",
           "injury_status": "ACTIVE",
-          "percent_owned": 38.56,
-          "percent_started": 6.23,
-          "projected_total_points": 42.09,
-          "total_points": 114.4
+          "percent_owned": 38.25,
+          "percent_started": 6.22,
+          "projected_total_points": 42.08,
+          "total_points": 122.5
         },
         {
           "name": "Jerry Jeudy",
@@ -3319,8 +3319,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 13.02,
-          "percent_started": 2.67,
+          "percent_owned": 12.61,
+          "percent_started": 1.91,
           "projected_total_points": 26.94,
           "total_points": 75.4
         }
@@ -3449,9 +3449,9 @@
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
           "percent_owned": 99.85,
-          "percent_started": 97.54,
-          "projected_total_points": 98.35,
-          "total_points": 181.6
+          "percent_started": 97.64,
+          "projected_total_points": 98.33,
+          "total_points": 196.9
         },
         {
           "name": "Chase Brown",
@@ -3467,8 +3467,8 @@
           ],
           "pro_team": "CIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 97.04,
-          "percent_started": 67.86,
+          "percent_owned": 96.91,
+          "percent_started": 66.22,
           "projected_total_points": 68.23,
           "total_points": 152.6
         },
@@ -3487,8 +3487,8 @@
           ],
           "pro_team": "PHI",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 97.81,
-          "percent_started": 84.07,
+          "percent_owned": 97.94,
+          "percent_started": 84.88,
           "projected_total_points": 86.15,
           "total_points": 137.1
         },
@@ -3506,8 +3506,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 92.23,
-          "percent_started": 25.6,
+          "percent_owned": 91.91,
+          "percent_started": 25.98,
           "projected_total_points": 54.65,
           "total_points": 110.7
         },
@@ -3525,8 +3525,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 92.84,
-          "percent_started": 69.25,
+          "percent_owned": 93.0,
+          "percent_started": 69.27,
           "projected_total_points": 52.93,
           "total_points": 140.4
         },
@@ -3545,8 +3545,8 @@
           ],
           "pro_team": "GB",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 97.41,
-          "percent_started": 79.33,
+          "percent_owned": 97.48,
+          "percent_started": 80.19,
           "projected_total_points": 86.05,
           "total_points": 206.4
         },
@@ -3562,9 +3562,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.06,
-          "percent_started": 69.79,
-          "projected_total_points": 85.27,
+          "percent_owned": 93.75,
+          "percent_started": 73.22,
+          "projected_total_points": 85.31,
           "total_points": 219.28
         },
         {
@@ -3581,9 +3581,9 @@
           ],
           "pro_team": "MIA",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 87.48,
-          "percent_started": 51.79,
-          "projected_total_points": 67.57,
+          "percent_owned": 86.8,
+          "percent_started": 33.37,
+          "projected_total_points": 53.73,
           "total_points": 127.7
         },
         {
@@ -3600,10 +3600,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 64.54,
-          "percent_started": 25.31,
+          "percent_owned": 64.77,
+          "percent_started": 24.75,
           "projected_total_points": 49.56,
-          "total_points": 62.5
+          "total_points": 73.5
         },
         {
           "name": "Spencer Shrader",
@@ -3616,8 +3616,8 @@
           ],
           "pro_team": "IND",
           "injury_status": "ACTIVE",
-          "percent_owned": 60.98,
-          "percent_started": 41.85,
+          "percent_owned": 64.19,
+          "percent_started": 49.93,
           "projected_total_points": 49.86,
           "total_points": 127.0
         },
@@ -3636,8 +3636,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 93.74,
-          "percent_started": 86.15,
+          "percent_owned": 93.94,
+          "percent_started": 86.25,
           "projected_total_points": 83.06,
           "total_points": 129.3
         },
@@ -3652,8 +3652,8 @@
           ],
           "pro_team": "CIN",
           "injury_status": "NORMAL",
-          "percent_owned": 39.47,
-          "percent_started": 27.68,
+          "percent_owned": 35.2,
+          "percent_started": 21.53,
           "projected_total_points": 27.26,
           "total_points": 68.0
         },
@@ -3672,8 +3672,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 38.96,
-          "percent_started": 6.18,
+          "percent_owned": 39.13,
+          "percent_started": 7.87,
           "projected_total_points": 50.37,
           "total_points": 77.9
         },
@@ -3693,9 +3693,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 32.61,
-          "percent_started": 9.25,
-          "projected_total_points": 29.44,
+          "percent_owned": 29.79,
+          "percent_started": 5.49,
+          "projected_total_points": 29.49,
           "total_points": 70.7
         },
         {
@@ -3712,9 +3712,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 20.22,
-          "percent_started": 1.05,
-          "projected_total_points": 11.57,
+          "percent_owned": 25.69,
+          "percent_started": 2.15,
+          "projected_total_points": 16.41,
           "total_points": 43.9
         },
         {
@@ -3728,8 +3728,8 @@
           ],
           "pro_team": "CLE",
           "injury_status": "NORMAL",
-          "percent_owned": 55.32,
-          "percent_started": 45.87,
+          "percent_owned": 62.02,
+          "percent_started": 54.09,
           "projected_total_points": 33.44,
           "total_points": 77.0
         }
@@ -3856,8 +3856,8 @@
           ],
           "pro_team": "IND",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.42,
-          "percent_started": 66.49,
+          "percent_owned": 99.48,
+          "percent_started": 80.4,
           "projected_total_points": 81.56,
           "total_points": 205.5
         },
@@ -3876,8 +3876,8 @@
           ],
           "pro_team": "ATL",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.13,
-          "percent_started": 86.56,
+          "percent_owned": 99.12,
+          "percent_started": 85.68,
           "projected_total_points": 72.91,
           "total_points": 178.1
         },
@@ -3896,8 +3896,8 @@
           ],
           "pro_team": "NYJ",
           "injury_status": "ACTIVE",
-          "percent_owned": 96.27,
-          "percent_started": 46.98,
+          "percent_owned": 96.28,
+          "percent_started": 55.7,
           "projected_total_points": 66.84,
           "total_points": 147.6
         },
@@ -3915,9 +3915,9 @@
             "IR"
           ],
           "pro_team": "CIN",
-          "injury_status": "QUESTIONABLE",
-          "percent_owned": 98.41,
-          "percent_started": 49.67,
+          "injury_status": "ACTIVE",
+          "percent_owned": 98.44,
+          "percent_started": 60.34,
           "projected_total_points": 70.74,
           "total_points": 183.7
         },
@@ -3933,8 +3933,8 @@
           ],
           "pro_team": "NE",
           "injury_status": "OUT",
-          "percent_owned": 62.8,
-          "percent_started": 13.68,
+          "percent_owned": 62.04,
+          "percent_started": 13.51,
           "projected_total_points": 0.0,
           "total_points": 182.2
         },
@@ -3952,8 +3952,8 @@
           ],
           "pro_team": "NE",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 39.5,
-          "percent_started": 4.17,
+          "percent_owned": 39.22,
+          "percent_started": 4.14,
           "projected_total_points": 0.0,
           "total_points": 33.8
         },
@@ -3971,9 +3971,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "ACTIVE",
-          "percent_owned": 95.96,
-          "percent_started": 79.92,
-          "projected_total_points": 50.51,
+          "percent_owned": 96.19,
+          "percent_started": 80.52,
+          "projected_total_points": 50.54,
           "total_points": 124.6
         },
         {
@@ -3990,8 +3990,8 @@
           ],
           "pro_team": "CAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 25.74,
-          "percent_started": 1.17,
+          "percent_owned": 25.3,
+          "percent_started": 1.18,
           "projected_total_points": 25.14,
           "total_points": 12.1
         },
@@ -4007,8 +4007,8 @@
           ],
           "pro_team": "SF",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.68,
-          "percent_started": 73.67,
+          "percent_owned": 98.79,
+          "percent_started": 77.21,
           "projected_total_points": 112.37,
           "total_points": 254.48
         },
@@ -4024,8 +4024,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "ACTIVE",
-          "percent_owned": 75.06,
-          "percent_started": 15.76,
+          "percent_owned": 74.11,
+          "percent_started": 15.1,
           "projected_total_points": 64.83,
           "total_points": 176.46
         },
@@ -4044,8 +4044,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 51.36,
-          "percent_started": 7.94,
+          "percent_owned": 50.78,
+          "percent_started": 7.54,
           "projected_total_points": 31.07,
           "total_points": 87.1
         },
@@ -4063,9 +4063,9 @@
           ],
           "pro_team": "DET",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 17.13,
-          "percent_started": 0.35,
-          "projected_total_points": 13.49,
+          "percent_owned": 18.49,
+          "percent_started": 0.4,
+          "projected_total_points": 11.79,
           "total_points": 0.0
         },
         {
@@ -4086,9 +4086,9 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 22.64,
-          "percent_started": 4.12,
-          "projected_total_points": 17.38,
+          "percent_owned": 22.51,
+          "percent_started": 4.0,
+          "projected_total_points": 17.4,
           "total_points": 31.2
         },
         {
@@ -4106,8 +4106,8 @@
           ],
           "pro_team": "SF",
           "injury_status": "ACTIVE",
-          "percent_owned": 49.92,
-          "percent_started": 14.84,
+          "percent_owned": 50.48,
+          "percent_started": 15.3,
           "projected_total_points": 43.87,
           "total_points": 125.2
         },
@@ -4122,10 +4122,10 @@
           ],
           "pro_team": "NE",
           "injury_status": "NORMAL",
-          "percent_owned": 27.18,
-          "percent_started": 16.98,
+          "percent_owned": 26.97,
+          "percent_started": 16.81,
           "projected_total_points": 19.35,
-          "total_points": 56.0
+          "total_points": 67.0
         },
         {
           "name": "Harrison Butker",
@@ -4138,8 +4138,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 36.32,
-          "percent_started": 24.84,
+          "percent_owned": 34.43,
+          "percent_started": 23.01,
           "projected_total_points": 0.0,
           "total_points": 79.0
         }
@@ -4267,9 +4267,9 @@
           ],
           "pro_team": "ARI",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 78.56,
-          "percent_started": 13.11,
-          "projected_total_points": 47.96,
+          "percent_owned": 78.32,
+          "percent_started": 13.01,
+          "projected_total_points": 47.97,
           "total_points": 53.4
         },
         {
@@ -4287,8 +4287,8 @@
           ],
           "pro_team": "DAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.67,
-          "percent_started": 46.93,
+          "percent_owned": 98.59,
+          "percent_started": 31.34,
           "projected_total_points": 59.02,
           "total_points": 188.6
         },
@@ -4307,8 +4307,8 @@
           ],
           "pro_team": "LAR",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 89.74,
-          "percent_started": 8.26,
+          "percent_owned": 89.54,
+          "percent_started": 8.17,
           "projected_total_points": 54.99,
           "total_points": 102.0
         },
@@ -4323,9 +4323,9 @@
             "IR"
           ],
           "pro_team": "WSH",
-          "injury_status": "QUESTIONABLE",
-          "percent_owned": 93.74,
-          "percent_started": 59.56,
+          "injury_status": "ACTIVE",
+          "percent_owned": 93.25,
+          "percent_started": 53.79,
           "projected_total_points": 91.87,
           "total_points": 160.52
         },
@@ -4343,8 +4343,8 @@
           ],
           "pro_team": "TEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.61,
-          "percent_started": 78.95,
+          "percent_owned": 94.72,
+          "percent_started": 79.02,
           "projected_total_points": 91.15,
           "total_points": 177.3
         },
@@ -4362,8 +4362,8 @@
           ],
           "pro_team": "SF",
           "injury_status": "ACTIVE",
-          "percent_owned": 99.23,
-          "percent_started": 93.12,
+          "percent_owned": 99.3,
+          "percent_started": 93.29,
           "projected_total_points": 69.54,
           "total_points": 174.4
         },
@@ -4381,10 +4381,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 84.25,
-          "percent_started": 41.01,
+          "percent_owned": 84.47,
+          "percent_started": 40.99,
           "projected_total_points": 52.43,
-          "total_points": 137.5
+          "total_points": 147.2
         },
         {
           "name": "Isaiah Likely",
@@ -4400,8 +4400,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "ACTIVE",
-          "percent_owned": 97.28,
-          "percent_started": 78.83,
+          "percent_owned": 97.46,
+          "percent_started": 79.45,
           "projected_total_points": 61.85,
           "total_points": 183.7
         },
@@ -4419,8 +4419,8 @@
           ],
           "pro_team": "ARI",
           "injury_status": "ACTIVE",
-          "percent_owned": 67.51,
-          "percent_started": 18.22,
+          "percent_owned": 67.16,
+          "percent_started": 10.02,
           "projected_total_points": 30.94,
           "total_points": 132.8
         },
@@ -4435,8 +4435,8 @@
           ],
           "pro_team": "JAX",
           "injury_status": "ACTIVE",
-          "percent_owned": 94.44,
-          "percent_started": 90.5,
+          "percent_owned": 94.63,
+          "percent_started": 90.76,
           "projected_total_points": 54.62,
           "total_points": 129.0
         },
@@ -4451,10 +4451,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 88.37,
-          "percent_started": 82.12,
-          "projected_total_points": 50.81,
-          "total_points": 121.0
+          "percent_owned": 88.62,
+          "percent_started": 82.53,
+          "projected_total_points": 50.8,
+          "total_points": 127.0
         },
         {
           "name": "Kirk Cousins",
@@ -4468,10 +4468,10 @@
           ],
           "pro_team": "MIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 69.68,
-          "percent_started": 33.53,
+          "percent_owned": 69.89,
+          "percent_started": 33.86,
           "projected_total_points": 77.34,
-          "total_points": 226.0
+          "total_points": 230.54
         },
         {
           "name": "Caleb Douglas",
@@ -4489,9 +4489,9 @@
           ],
           "pro_team": "MIA",
           "injury_status": "ACTIVE",
-          "percent_owned": 39.19,
-          "percent_started": 14.28,
-          "projected_total_points": 55.07,
+          "percent_owned": 40.38,
+          "percent_started": 15.11,
+          "projected_total_points": 54.92,
           "total_points": 94.6
         },
         {
@@ -4509,7 +4509,7 @@
           ],
           "pro_team": "TEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 11.55,
+          "percent_owned": 11.57,
           "percent_started": 3.19,
           "projected_total_points": 42.18,
           "total_points": 79.9
@@ -4525,8 +4525,8 @@
           ],
           "pro_team": "NYG",
           "injury_status": "NORMAL",
-          "percent_owned": 15.72,
-          "percent_started": 8.56,
+          "percent_owned": 15.1,
+          "percent_started": 8.2,
           "projected_total_points": 27.72,
           "total_points": 66.0
         },
@@ -4544,8 +4544,8 @@
           ],
           "pro_team": "LAC",
           "injury_status": "ACTIVE",
-          "percent_owned": 10.74,
-          "percent_started": 3.24,
+          "percent_owned": 11.86,
+          "percent_started": 3.99,
           "projected_total_points": 28.01,
           "total_points": 53.9
         },
@@ -4564,8 +4564,8 @@
           ],
           "pro_team": "DEN",
           "injury_status": "ACTIVE",
-          "percent_owned": 36.28,
-          "percent_started": 10.12,
+          "percent_owned": 40.89,
+          "percent_started": 13.23,
           "projected_total_points": 48.69,
           "total_points": 93.4
         }
@@ -4694,7 +4694,7 @@
           "pro_team": "DAL",
           "injury_status": "QUESTIONABLE",
           "percent_owned": 99.87,
-          "percent_started": 50.55,
+          "percent_started": 34.26,
           "projected_total_points": 85.69,
           "total_points": 293.5
         },
@@ -4712,9 +4712,9 @@
           ],
           "pro_team": "BAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 98.87,
-          "percent_started": 59.38,
-          "projected_total_points": 76.79,
+          "percent_owned": 98.94,
+          "percent_started": 72.72,
+          "projected_total_points": 76.78,
           "total_points": 189.98
         },
         {
@@ -4729,8 +4729,8 @@
           ],
           "pro_team": "BAL",
           "injury_status": "INJURY_RESERVE",
-          "percent_owned": 69.7,
-          "percent_started": 10.48,
+          "percent_owned": 69.27,
+          "percent_started": 10.38,
           "projected_total_points": 0.0,
           "total_points": 79.08
         },
@@ -4749,7 +4749,7 @@
           "pro_team": "CLE",
           "injury_status": "QUESTIONABLE",
           "percent_owned": 92.11,
-          "percent_started": 62.79,
+          "percent_started": 62.39,
           "projected_total_points": 65.76,
           "total_points": 127.2
         },
@@ -4768,8 +4768,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "ACTIVE",
-          "percent_owned": 84.54,
-          "percent_started": 31.76,
+          "percent_owned": 84.46,
+          "percent_started": 30.66,
           "projected_total_points": 55.92,
           "total_points": 117.0
         },
@@ -4787,8 +4787,8 @@
           ],
           "pro_team": "ATL",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 75.71,
-          "percent_started": 41.61,
+          "percent_owned": 74.73,
+          "percent_started": 38.08,
           "projected_total_points": 38.55,
           "total_points": 90.3
         },
@@ -4806,9 +4806,9 @@
           ],
           "pro_team": "PHI",
           "injury_status": "QUESTIONABLE",
-          "percent_owned": 61.3,
-          "percent_started": 11.99,
-          "projected_total_points": 37.03,
+          "percent_owned": 60.82,
+          "percent_started": 13.21,
+          "projected_total_points": 37.04,
           "total_points": 80.7
         },
         {
@@ -4826,8 +4826,8 @@
           ],
           "pro_team": "WSH",
           "injury_status": "ACTIVE",
-          "percent_owned": 88.99,
-          "percent_started": 51.05,
+          "percent_owned": 88.82,
+          "percent_started": 47.43,
           "projected_total_points": 54.34,
           "total_points": 138.7
         },
@@ -4846,8 +4846,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "ACTIVE",
-          "percent_owned": 77.86,
-          "percent_started": 27.02,
+          "percent_owned": 78.75,
+          "percent_started": 30.48,
           "projected_total_points": 57.05,
           "total_points": 119.2
         },
@@ -4865,9 +4865,9 @@
           ],
           "pro_team": "SEA",
           "injury_status": "ACTIVE",
-          "percent_owned": 89.67,
-          "percent_started": 73.15,
-          "projected_total_points": 78.59,
+          "percent_owned": 90.58,
+          "percent_started": 75.87,
+          "projected_total_points": 78.55,
           "total_points": 61.4
         },
         {
@@ -4881,8 +4881,8 @@
           ],
           "pro_team": "DAL",
           "injury_status": "ACTIVE",
-          "percent_owned": 90.96,
-          "percent_started": 63.96,
+          "percent_owned": 87.99,
+          "percent_started": 46.86,
           "projected_total_points": 38.87,
           "total_points": 115.0
         },
@@ -4897,8 +4897,8 @@
           ],
           "pro_team": "PIT",
           "injury_status": "NORMAL",
-          "percent_owned": 85.7,
-          "percent_started": 63.08,
+          "percent_owned": 85.62,
+          "percent_started": 62.48,
           "projected_total_points": 37.7,
           "total_points": 107.0
         },
@@ -4916,8 +4916,8 @@
           ],
           "pro_team": "CIN",
           "injury_status": "ACTIVE",
-          "percent_owned": 30.1,
-          "percent_started": 9.6,
+          "percent_owned": 29.48,
+          "percent_started": 7.96,
           "projected_total_points": 45.32,
           "total_points": 84.6
         },
@@ -4933,9 +4933,9 @@
           ],
           "pro_team": "HOU",
           "injury_status": "ACTIVE",
-          "percent_owned": 89.6,
-          "percent_started": 61.37,
-          "projected_total_points": 97.78,
+          "percent_owned": 90.1,
+          "percent_started": 64.61,
+          "projected_total_points": 97.65,
           "total_points": 241.3
         },
         {
@@ -4949,8 +4949,8 @@
           ],
           "pro_team": "KC",
           "injury_status": "NORMAL",
-          "percent_owned": 58.71,
-          "percent_started": 37.73,
+          "percent_owned": 58.09,
+          "percent_started": 36.8,
           "projected_total_points": 37.46,
           "total_points": 86.0
         },
@@ -4968,7 +4968,7 @@
           ],
           "pro_team": "None",
           "injury_status": "ACTIVE",
-          "percent_owned": 0.98,
+          "percent_owned": 0.94,
           "percent_started": 0.13,
           "projected_total_points": 0.0,
           "total_points": 22.0
