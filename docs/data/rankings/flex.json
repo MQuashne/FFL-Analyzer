@@ -1,7 +1,7 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/flex.php",
-  "fetched_at": "2026-12-12T05:16:02.632935+00:00",
+  "fetched_at": "2026-12-12T21:41:33.821360+00:00",
   "headers": [
     "",
     "",
@@ -53,9 +53,9 @@
     [
       "4",
       "",
-      "Bucky Irving (TB)",
+      "Bijan Robinson (ATL)",
       "RB4",
-      "at BAL",
+      "at CLE",
       "Coach Upside rating",
       "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
@@ -63,9 +63,9 @@
     [
       "5",
       "",
-      "Bijan Robinson (ATL)",
+      "Bucky Irving (TB)",
       "RB5",
-      "at CLE",
+      "at BAL",
       "Coach Upside rating",
       "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
@@ -73,22 +73,22 @@
     [
       "6",
       "",
-      "Christian McCaffrey (SF)",
-      "RB6",
-      "vs. LAR",
-      "",
-      "",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
-    ],
-    [
-      "7",
-      "",
       "Jaxon Smith-Njigba (SEA)",
       "WR1",
       "vs. NYG",
       "Coach Upside rating",
       "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+    ],
+    [
+      "7",
+      "",
+      "Christian McCaffrey (SF)",
+      "RB6",
+      "vs. LAR",
+      "",
+      "",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "8",
@@ -106,8 +106,8 @@
       "Amon-Ra St. Brown (DET)",
       "WR2",
       "vs. TEN",
-      "Coach Upside rating \u2013 No rating available",
-      "Coach Bust rating \u2013 No rating available",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
@@ -123,29 +123,29 @@
     [
       "11",
       "",
-      "Tony Pollard (TEN)",
+      "Jahmyr Gibbs (DET) Q",
       "RB9",
+      "vs. TEN",
+      "",
+      "",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+    ],
+    [
+      "12",
+      "",
+      "Tony Pollard (TEN)",
+      "RB10",
       "at DET",
       "",
       "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
-      "12",
-      "",
-      "Jonah Coleman (DEN)",
-      "RB10",
-      "at NYJ",
-      "",
-      "",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
-    ],
-    [
       "13",
       "",
-      "Zach Charbonnet (SEA)",
+      "Jonah Coleman (DEN)",
       "RB11",
-      "vs. NYG",
+      "at NYJ",
       "",
       "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
@@ -153,35 +153,45 @@
     [
       "14",
       "",
-      "Derrick Henry (BAL)",
+      "Zach Charbonnet (SEA)",
       "RB12",
+      "vs. NYG",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
+    ],
+    [
+      "15",
+      "",
+      "Derrick Henry (BAL)",
+      "RB13",
       "vs. TB",
       "",
       "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
-      "15",
+      "16",
       "",
       "Josh Jacobs (GB) Q",
-      "RB13",
+      "RB14",
       "vs. BUF",
       "",
       "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
-      "16",
+      "17",
       "",
       "Ashton Jeanty (LV)",
-      "RB14",
+      "RB15",
       "vs. LAC",
       "",
       "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
-      "17",
+      "18",
       "",
       "Ja'Marr Chase (CIN)",
       "WR3",
@@ -191,21 +201,11 @@
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
-      "18",
-      "",
-      "D'Andre Swift (CHI) Q",
-      "RB15",
-      "at MIA",
-      "",
-      "",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
-    ],
-    [
       "19",
       "",
-      "Jahmyr Gibbs (DET) Q",
+      "D'Andre Swift (CHI) Q",
       "RB16",
-      "vs. TEN",
+      "at MIA",
       "",
       "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
