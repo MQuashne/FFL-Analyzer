@@ -1,17 +1,20 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/qb.php",
-  "fetched_at": "2026-12-17T04:52:12.756300+00:00",
+  "fetched_at": "2026-12-17T12:30:04.161995+00:00",
   "headers": [
     "",
     "",
     "",
     "",
+    "CONSENSUS SENTIMENT",
     "THIS WEEK",
     "RK",
     "WSIS",
     "Player Name",
     "OPP",
+    "UPSIDE (?)",
+    "BUST (?)",
     "MATCHUP (?)",
     "START/SIT",
     "PROJ. FPTS"
@@ -22,24 +25,30 @@
       "",
       "Josh Allen (BUF)",
       "vs. CHI",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
-      "22.8"
+      "22.9"
     ],
     [
       "2",
       "",
       "Joe Burrow (CIN)",
       "at CAR",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
-      "22.4"
+      "22.3"
     ],
     [
       "3",
       "",
       "Brock Purdy (SF)",
       "at LAC",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
       "22.0"
@@ -49,6 +58,8 @@
       "",
       "Jordan Love (GB)",
       "vs. MIA",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
       "21.3"
@@ -58,24 +69,30 @@
       "",
       "Caleb Williams (CHI)",
       "at BUF",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
-      "20.6"
+      "20.5"
     ],
     [
       "6",
       "",
       "Anthony Richardson Sr. (IND)",
       "at TEN",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "B+",
-      "20.0"
+      "19.9"
     ],
     [
       "7",
       "",
       "Patrick Mahomes II (KC)",
       "vs. NE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "B",
       "19.3"
@@ -85,150 +102,184 @@
       "",
       "Dak Prescott (DAL)",
       "at LAR",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "B",
-      "18.7"
+      "18.6"
     ],
     [
       "9",
       "",
       "C.J. Stroud (HOU)",
       "vs. JAC",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "B",
-      "18.5"
+      "18.4"
     ],
     [
       "10",
       "",
       "Cam Ward (TEN)",
       "vs. IND",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "B",
-      "18.4"
+      "18.3"
     ],
     [
       "11",
       "",
       "Bryce Young (CAR)",
       "vs. CIN",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "B-",
-      "18.1"
+      "18.0"
     ],
     [
       "12",
       "",
       "Jayden Daniels (WAS)",
       "vs. ATL",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "C+",
-      "17.9"
+      "17.7"
     ],
     [
       "13",
       "",
       "Kirk Cousins (MIN)",
       "vs. DET",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "C",
-      "17.6"
+      "17.5"
     ],
     [
       "14",
       "",
       "Matthew Stafford (LAR)",
       "vs. DAL",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "C",
-      "17.4"
+      "17.3"
     ],
     [
       "15",
       "",
       "Bo Nix (DEN)",
       "at LV",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "C",
-      "17.2"
+      "17.0"
     ],
     [
       "16",
       "",
       "Baker Mayfield (TB)",
       "vs. NO",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "C",
-      "17.0"
+      "16.8"
     ],
     [
       "17",
       "",
-      "Shedeur Sanders (CLE)",
-      "at NYG",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
+      "Justin Herbert (LAC)",
+      "vs. SF",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "C-",
-      "16.9"
+      "16.6"
     ],
     [
       "18",
       "",
-      "Justin Herbert (LAC)",
-      "vs. SF",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "Shedeur Sanders (CLE)",
+      "at NYG",
+      "",
+      "",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "C-",
-      "16.6"
+      "16.3"
     ],
     [
       "19",
       "",
       "Jared Goff (DET)",
       "at MIN",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "D+",
-      "16.4"
+      "16.0"
     ],
     [
       "20",
       "",
       "Sam Darnold (SEA)",
       "at PHI",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "D",
-      "16.0"
+      "15.7"
     ],
     [
       "21",
       "",
       "Geno Smith (NYJ)",
       "at ARI",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "D",
-      "15.6"
+      "15.5"
     ],
     [
       "22",
       "",
       "Fernando Mendoza (LV)",
       "vs. DEN",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "D-",
-      "15.4"
+      "15.2"
     ],
     [
       "23",
       "",
       "J.J. McCarthy (NYG)",
       "vs. CLE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
-      "15.0"
+      "14.9"
     ],
     [
       "24",
       "",
       "Spencer Rattler (NO)",
       "at TB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
       "14.7"
@@ -238,6 +289,8 @@
       "",
       "Jacoby Brissett (BAL)",
       "at PIT",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "14.2"
@@ -247,6 +300,8 @@
       "",
       "Malik Willis (MIA) Q",
       "at GB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
       "13.7"
@@ -254,8 +309,10 @@
     [
       "27",
       "",
-      "Andy Dalton (ATL)",
-      "at WAS",
+      "Mason Rudolph (PIT)",
+      "vs. BAL",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "13.1"
@@ -263,8 +320,10 @@
     [
       "28",
       "",
-      "Mason Rudolph (PIT)",
-      "vs. BAL",
+      "Andy Dalton (ATL)",
+      "at WAS",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "12.5"
@@ -274,78 +333,96 @@
       "",
       "Kedon Slovis (ARI)",
       "vs. NYJ",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
-      "11.0"
+      "11.9"
     ],
     [
       "30",
       "",
       "Joe Milton III (PHI)",
       "vs. SEA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
-      "11.9"
+      "11.1"
     ],
     [
       "31",
       "",
       "Tommy DeVito (NE)",
       "at KC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
-      "10.1"
+      "10.0"
     ],
     [
       "32",
       "",
       "Trevor Lawrence (JAC) Q",
       "at HOU",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
-      "9.2"
+      "8.9"
     ],
     [
       "33",
       "",
       "Quinn Ewers (JAC)",
       "at HOU",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
-      "8.2"
+      "7.4"
     ],
     [
       "34",
       "",
       "Carson Beck (ARI) Q",
       "vs. NYJ",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
-      "7.1"
+      "6.2"
     ],
     [
       "35",
       "",
       "Kyle McCord (MIA)",
       "at GB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
-      "6.2"
+      "1.2"
     ],
     [
       "36",
       "",
       "Jameis Winston (NYG)",
       "vs. CLE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
-      "1.2"
+      "0.9"
     ],
     [
       "37",
       "",
       "Marcus Mariota (WAS)",
       "vs. ATL",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.6"
@@ -355,15 +432,19 @@
       "",
       "Justin Fields (KC)",
       "vs. NE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
-      "0.9"
+      "0.5"
     ],
     [
       "39",
       "",
       "Tanner McKee (PHI)",
       "vs. SEA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "0.5"
@@ -373,6 +454,8 @@
       "",
       "Mac Jones (SF)",
       "at LAC",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.5"
@@ -382,6 +465,8 @@
       "",
       "Kyle Allen (BUF)",
       "vs. CHI",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.5"
@@ -391,6 +476,8 @@
       "",
       "Joshua Dobbs (DET)",
       "at MIN",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "0.5"
@@ -400,6 +487,8 @@
       "",
       "Riley Leonard (IND)",
       "at TEN",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.5"
@@ -409,6 +498,8 @@
       "",
       "Jalon Daniels (TB)",
       "vs. NO",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.5"
@@ -418,15 +509,19 @@
       "",
       "Ty Simpson (LAR)",
       "vs. DAL",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
-      "0.5"
+      "0.4"
     ],
     [
       "46",
       "",
       "Daniel Jones (ATL)",
       "at WAS",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.4"
@@ -436,6 +531,8 @@
       "",
       "Tyson Bagent (CHI)",
       "at BUF",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.4"
@@ -445,15 +542,19 @@
       "",
       "Behren Morton (NE)",
       "at KC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
-      "0.5"
+      "0.4"
     ],
     [
       "49",
       "",
       "Jarrett Stidham (DEN)",
       "at LV",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.4"
@@ -463,6 +564,8 @@
       "",
       "Carson Wentz (MIN)",
       "vs. DET",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.4"
@@ -472,6 +575,8 @@
       "",
       "Mitchell Trubisky (TEN)",
       "vs. IND",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.4"
@@ -481,6 +586,8 @@
       "",
       "DJ Uiagalelei (LAC)",
       "vs. SF",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.4"
@@ -490,6 +597,8 @@
       "",
       "Sam Howell (DAL)",
       "at LAR",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "0.4"
@@ -499,6 +608,8 @@
       "",
       "Taylen Green (CLE)",
       "at NYG",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.4"
@@ -508,6 +619,8 @@
       "",
       "Jalen Milroe (SEA)",
       "at PHI",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.4"
@@ -517,6 +630,8 @@
       "",
       "Nick Mullens (SEA)",
       "at PHI",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.4"
@@ -526,6 +641,8 @@
       "",
       "Aidan O'Connell (LV)",
       "vs. DEN",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.4"
@@ -535,6 +652,8 @@
       "",
       "Tyrod Taylor (GB)",
       "vs. MIA",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.3"
@@ -544,6 +663,8 @@
       "",
       "Hendon Hooker (TEN)",
       "vs. IND",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.3"
@@ -553,6 +674,8 @@
       "",
       "Cade Klubnik (NYJ)",
       "at ARI",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.3"
@@ -562,6 +685,8 @@
       "",
       "Kyler Murray (MIN)",
       "vs. DET",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.2"
@@ -571,6 +696,8 @@
       "",
       "Drake Maye (NE)",
       "at KC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "0.2"
@@ -580,6 +707,8 @@
       "",
       "Case Keenum (CHI)",
       "at BUF",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.2"
@@ -589,6 +718,8 @@
       "",
       "Will Howard (PIT)",
       "vs. BAL",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.2"
@@ -598,6 +729,8 @@
       "",
       "Davis Mills (HOU)",
       "vs. JAC",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.1"
@@ -607,6 +740,8 @@
       "",
       "Max Brosmer (MIN)",
       "vs. DET",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.0"
@@ -616,6 +751,8 @@
       "",
       "Josh Johnson (ARI)",
       "vs. NYJ",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "F",
       "0.0"
@@ -625,6 +762,8 @@
       "",
       "Jake Haener (NYG)",
       "vs. CLE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.0"
@@ -634,6 +773,8 @@
       "",
       "Brady Cook (MIA)",
       "at GB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
       "0.0"
@@ -643,6 +784,8 @@
       "",
       "Jake Browning (LAC)",
       "vs. SF",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.0"
@@ -652,6 +795,8 @@
       "",
       "Athan Kaliakmanis (WAS)",
       "vs. ATL",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.0"
@@ -661,6 +806,8 @@
       "",
       "Trey Lance (LAC) IR",
       "vs. SF",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.0"
@@ -670,6 +817,8 @@
       "",
       "Dillon Gabriel (CLE)",
       "at NYG",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "0.0"
@@ -679,6 +828,8 @@
       "",
       "Kurtis Rourke (SF)",
       "at LAC",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "0.0"
@@ -688,6 +839,8 @@
       "",
       "Garrett Nussmeier (KC)",
       "vs. NE",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "F",
       "-"
@@ -697,6 +850,8 @@
       "",
       "Jimmy Garoppolo (LAR)",
       "vs. DAL",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "F",
       "-"
@@ -706,6 +861,8 @@
       "",
       "Tyler Shough (NO) Q",
       "at TB",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "F",
       "-"
@@ -715,6 +872,8 @@
       "",
       "Brandon Allen (NE)",
       "at KC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "F",
       "-"
