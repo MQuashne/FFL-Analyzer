@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T22:39:25.223185+00:00",
+  "fetched_at": "2026-12-24T05:06:08.643040+00:00",
   "players": [
     {
       "name": "Jake Bates",
@@ -12,8 +12,8 @@
       ],
       "pro_team": "DET",
       "injury_status": "ACTIVE",
-      "percent_owned": 73.32,
-      "percent_started": 63.04,
+      "percent_owned": 73.41,
+      "percent_started": 63.3,
       "projected_total_points": 27.89,
       "total_points": 129.0
     },
@@ -29,8 +29,8 @@
       ],
       "pro_team": "DEN",
       "injury_status": "ACTIVE",
-      "percent_owned": 70.54,
-      "percent_started": 34.96,
+      "percent_owned": 70.47,
+      "percent_started": 34.57,
       "projected_total_points": 52.85,
       "total_points": 204.38
     },
@@ -45,8 +45,8 @@
       ],
       "pro_team": "JAX",
       "injury_status": [],
-      "percent_owned": 62.45,
-      "percent_started": 42.06,
+      "percent_owned": 62.08,
+      "percent_started": 41.42,
       "projected_total_points": 22.26,
       "total_points": 101.0
     },
@@ -65,8 +65,8 @@
       ],
       "pro_team": "LAR",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 61.12,
-      "percent_started": 13.82,
+      "percent_owned": 61.02,
+      "percent_started": 13.81,
       "projected_total_points": 0.0,
       "total_points": 173.6
     },
@@ -84,10 +84,26 @@
       ],
       "pro_team": "GB",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 54.21,
-      "percent_started": 16.17,
+      "percent_owned": 53.85,
+      "percent_started": 16.01,
       "projected_total_points": 0.0,
       "total_points": 109.1
+    },
+    {
+      "name": "Lions D/ST",
+      "playerId": -16008,
+      "position": "D/ST",
+      "eligible_slots": [
+        "D/ST",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "DET",
+      "injury_status": [],
+      "percent_owned": 53.47,
+      "percent_started": 42.02,
+      "projected_total_points": 17.45,
+      "total_points": 90.0
     },
     {
       "name": "Chig Okonkwo",
@@ -103,26 +119,10 @@
       ],
       "pro_team": "WSH",
       "injury_status": "ACTIVE",
-      "percent_owned": 52.59,
-      "percent_started": 25.37,
+      "percent_owned": 51.89,
+      "percent_started": 24.5,
       "projected_total_points": 22.2,
       "total_points": 78.0
-    },
-    {
-      "name": "Lions D/ST",
-      "playerId": -16008,
-      "position": "D/ST",
-      "eligible_slots": [
-        "D/ST",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "DET",
-      "injury_status": [],
-      "percent_owned": 52.37,
-      "percent_started": 40.58,
-      "projected_total_points": 17.45,
-      "total_points": 90.0
     },
     {
       "name": "Courtland Sutton",
@@ -139,8 +139,8 @@
       ],
       "pro_team": "DEN",
       "injury_status": "ACTIVE",
-      "percent_owned": 51.37,
-      "percent_started": 8.73,
+      "percent_owned": 51.27,
+      "percent_started": 8.66,
       "projected_total_points": 19.17,
       "total_points": 74.1
     },
@@ -158,8 +158,8 @@
       ],
       "pro_team": "HOU",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 50.05,
-      "percent_started": 7.86,
+      "percent_owned": 49.84,
+      "percent_started": 7.83,
       "projected_total_points": 0.0,
       "total_points": 75.7
     },
@@ -177,8 +177,8 @@
       ],
       "pro_team": "NE",
       "injury_status": "ACTIVE",
-      "percent_owned": 47.66,
-      "percent_started": 15.77,
+      "percent_owned": 47.74,
+      "percent_started": 15.9,
       "projected_total_points": 24.32,
       "total_points": 126.7
     },
@@ -196,10 +196,26 @@
       ],
       "pro_team": "BAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 43.43,
-      "percent_started": 8.23,
+      "percent_owned": 43.33,
+      "percent_started": 8.19,
       "projected_total_points": 14.06,
       "total_points": 89.5
+    },
+    {
+      "name": "Matt Gay",
+      "playerId": 4249087,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "LV",
+      "injury_status": "ACTIVE",
+      "percent_owned": 42.34,
+      "percent_started": 35.3,
+      "projected_total_points": 30.15,
+      "total_points": 142.0
     },
     {
       "name": "Makai Lemon",
@@ -217,26 +233,10 @@
       ],
       "pro_team": "PHI",
       "injury_status": "ACTIVE",
-      "percent_owned": 40.54,
+      "percent_owned": 40.45,
       "percent_started": 4.82,
       "projected_total_points": 23.81,
       "total_points": 115.3
-    },
-    {
-      "name": "Matt Gay",
-      "playerId": 4249087,
-      "position": "K",
-      "eligible_slots": [
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "LV",
-      "injury_status": "ACTIVE",
-      "percent_owned": 40.42,
-      "percent_started": 33.13,
-      "projected_total_points": 30.15,
-      "total_points": 142.0
     },
     {
       "name": "Ravens D/ST",
@@ -249,8 +249,8 @@
       ],
       "pro_team": "BAL",
       "injury_status": [],
-      "percent_owned": 39.1,
-      "percent_started": 27.16,
+      "percent_owned": 39.24,
+      "percent_started": 27.45,
       "projected_total_points": 18.63,
       "total_points": 75.0
     },
@@ -266,8 +266,8 @@
       ],
       "pro_team": "LAC",
       "injury_status": "ACTIVE",
-      "percent_owned": 37.94,
-      "percent_started": 14.13,
+      "percent_owned": 38.47,
+      "percent_started": 14.73,
       "projected_total_points": 45.09,
       "total_points": 179.32
     },
@@ -286,7 +286,7 @@
       ],
       "pro_team": "SEA",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 36.71,
+      "percent_owned": 36.6,
       "percent_started": 4.98,
       "projected_total_points": 0.0,
       "total_points": 47.3
@@ -306,8 +306,8 @@
       ],
       "pro_team": "NYJ",
       "injury_status": "ACTIVE",
-      "percent_owned": 36.51,
-      "percent_started": 7.42,
+      "percent_owned": 36.32,
+      "percent_started": 7.29,
       "projected_total_points": 23.44,
       "total_points": 91.9
     },
@@ -325,8 +325,8 @@
       ],
       "pro_team": "NO",
       "injury_status": "ACTIVE",
-      "percent_owned": 35.58,
-      "percent_started": 4.11,
+      "percent_owned": 35.45,
+      "percent_started": 4.12,
       "projected_total_points": 12.71,
       "total_points": 104.5
     },
@@ -341,10 +341,26 @@
       ],
       "pro_team": "PHI",
       "injury_status": [],
-      "percent_owned": 34.6,
-      "percent_started": 24.9,
+      "percent_owned": 34.41,
+      "percent_started": 24.75,
       "projected_total_points": 9.67,
       "total_points": 48.0
+    },
+    {
+      "name": "Saints D/ST",
+      "playerId": -16018,
+      "position": "D/ST",
+      "eligible_slots": [
+        "D/ST",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NO",
+      "injury_status": [],
+      "percent_owned": 34.37,
+      "percent_started": 30.01,
+      "projected_total_points": 17.02,
+      "total_points": 55.0
     },
     {
       "name": "Devaughn Vele",
@@ -361,27 +377,10 @@
       ],
       "pro_team": "NO",
       "injury_status": "ACTIVE",
-      "percent_owned": 34.26,
-      "percent_started": 5.41,
+      "percent_owned": 34.09,
+      "percent_started": 5.34,
       "projected_total_points": 21.97,
       "total_points": 137.3
-    },
-    {
-      "name": "Drew Stevens",
-      "playerId": 5081335,
-      "position": "K",
-      "eligible_slots": [
-        "Rookie",
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "WSH",
-      "injury_status": "INJURY_RESERVE",
-      "percent_owned": 33.57,
-      "percent_started": 25.17,
-      "projected_total_points": 0.0,
-      "total_points": 128.0
     },
     {
       "name": "Alec Pierce",
@@ -398,10 +397,27 @@
       ],
       "pro_team": "IND",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 32.13,
+      "percent_owned": 32.09,
       "percent_started": 0.49,
       "projected_total_points": 0.0,
       "total_points": 12.2
+    },
+    {
+      "name": "Drew Stevens",
+      "playerId": 5081335,
+      "position": "K",
+      "eligible_slots": [
+        "Rookie",
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "WSH",
+      "injury_status": "INJURY_RESERVE",
+      "percent_owned": 32.07,
+      "percent_started": 23.59,
+      "projected_total_points": 0.0,
+      "total_points": 128.0
     },
     {
       "name": "Kaelon Black",
@@ -418,26 +434,10 @@
       ],
       "pro_team": "SF",
       "injury_status": "ACTIVE",
-      "percent_owned": 31.43,
-      "percent_started": 3.0,
+      "percent_owned": 31.32,
+      "percent_started": 2.98,
       "projected_total_points": 18.21,
       "total_points": 81.6
-    },
-    {
-      "name": "Saints D/ST",
-      "playerId": -16018,
-      "position": "D/ST",
-      "eligible_slots": [
-        "D/ST",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NO",
-      "injury_status": [],
-      "percent_owned": 31.21,
-      "percent_started": 26.55,
-      "projected_total_points": 17.02,
-      "total_points": 55.0
     },
     {
       "name": "Brian Thomas Jr.",
@@ -454,26 +454,10 @@
       ],
       "pro_team": "JAX",
       "injury_status": "ACTIVE",
-      "percent_owned": 30.02,
-      "percent_started": 2.49,
+      "percent_owned": 29.98,
+      "percent_started": 2.48,
       "projected_total_points": 14.27,
       "total_points": 52.1
-    },
-    {
-      "name": "Jets D/ST",
-      "playerId": -16020,
-      "position": "D/ST",
-      "eligible_slots": [
-        "D/ST",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYJ",
-      "injury_status": [],
-      "percent_owned": 29.93,
-      "percent_started": 22.08,
-      "projected_total_points": 16.34,
-      "total_points": 79.0
     },
     {
       "name": "Tyler Shough",
@@ -487,29 +471,10 @@
       ],
       "pro_team": "NO",
       "injury_status": "OUT",
-      "percent_owned": 29.88,
-      "percent_started": 3.25,
+      "percent_owned": 29.78,
+      "percent_started": 3.24,
       "projected_total_points": 32.38,
       "total_points": 183.12
-    },
-    {
-      "name": "Raheim Sanders",
-      "playerId": 4601080,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "CLE",
-      "injury_status": "ACTIVE",
-      "percent_owned": 29.65,
-      "percent_started": 9.99,
-      "projected_total_points": 1.53,
-      "total_points": 58.9
     },
     {
       "name": "Michael Wilson",
@@ -526,10 +491,26 @@
       ],
       "pro_team": "ARI",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 29.6,
-      "percent_started": 3.02,
+      "percent_owned": 29.57,
+      "percent_started": 3.01,
       "projected_total_points": 0.0,
       "total_points": 120.68
+    },
+    {
+      "name": "Jets D/ST",
+      "playerId": -16020,
+      "position": "D/ST",
+      "eligible_slots": [
+        "D/ST",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NYJ",
+      "injury_status": [],
+      "percent_owned": 29.52,
+      "percent_started": 21.62,
+      "projected_total_points": 16.34,
+      "total_points": 79.0
     },
     {
       "name": "Wan'Dale Robinson",
@@ -546,10 +527,29 @@
       ],
       "pro_team": "TEN",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 28.88,
+      "percent_owned": 28.84,
       "percent_started": 1.41,
       "projected_total_points": 0.0,
       "total_points": 81.3
+    },
+    {
+      "name": "Raheim Sanders",
+      "playerId": 4601080,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "CLE",
+      "injury_status": "ACTIVE",
+      "percent_owned": 28.56,
+      "percent_started": 9.15,
+      "projected_total_points": 1.53,
+      "total_points": 58.9
     },
     {
       "name": "Michael Pittman Jr.",
@@ -566,7 +566,7 @@
       ],
       "pro_team": "PIT",
       "injury_status": "ACTIVE",
-      "percent_owned": 28.61,
+      "percent_owned": 28.55,
       "percent_started": 1.75,
       "projected_total_points": 9.73,
       "total_points": 25.1
@@ -585,8 +585,8 @@
       ],
       "pro_team": "JAX",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 28.29,
-      "percent_started": 3.03,
+      "percent_owned": 27.99,
+      "percent_started": 2.99,
       "projected_total_points": 4.79,
       "total_points": 86.5
     },
@@ -601,8 +601,8 @@
       ],
       "pro_team": "TB",
       "injury_status": "ACTIVE",
-      "percent_owned": 27.73,
-      "percent_started": 19.87,
+      "percent_owned": 27.6,
+      "percent_started": 19.74,
       "projected_total_points": 23.18,
       "total_points": 125.0
     },
@@ -618,8 +618,8 @@
       ],
       "pro_team": "CLE",
       "injury_status": "ACTIVE",
-      "percent_owned": 26.64,
-      "percent_started": 11.1,
+      "percent_owned": 26.37,
+      "percent_started": 10.79,
       "projected_total_points": 46.79,
       "total_points": 64.84
     },
@@ -638,7 +638,7 @@
       ],
       "pro_team": "WSH",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 26.04,
+      "percent_owned": 26.02,
       "percent_started": 5.91,
       "projected_total_points": 0.0,
       "total_points": 46.0
@@ -654,8 +654,8 @@
       ],
       "pro_team": "WSH",
       "injury_status": [],
-      "percent_owned": 25.8,
-      "percent_started": 18.45,
+      "percent_owned": 25.53,
+      "percent_started": 18.18,
       "projected_total_points": 16.77,
       "total_points": 81.0
     },
@@ -673,8 +673,8 @@
       ],
       "pro_team": "DAL",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 25.33,
-      "percent_started": 4.43,
+      "percent_owned": 25.22,
+      "percent_started": 4.41,
       "projected_total_points": 0.0,
       "total_points": 54.6
     },
@@ -692,27 +692,10 @@
       ],
       "pro_team": "MIA",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 24.7,
-      "percent_started": 9.59,
+      "percent_owned": 24.69,
+      "percent_started": 9.58,
       "projected_total_points": 0.0,
       "total_points": 24.6
-    },
-    {
-      "name": "Dominic Zvada",
-      "playerId": 5082424,
-      "position": "K",
-      "eligible_slots": [
-        "Rookie",
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYG",
-      "injury_status": "ACTIVE",
-      "percent_owned": 24.34,
-      "percent_started": 15.18,
-      "projected_total_points": 0.0,
-      "total_points": 109.0
     },
     {
       "name": "Germie Bernard",
@@ -730,10 +713,27 @@
       ],
       "pro_team": "PIT",
       "injury_status": "ACTIVE",
-      "percent_owned": 24.14,
-      "percent_started": 2.83,
+      "percent_owned": 24.06,
+      "percent_started": 2.84,
       "projected_total_points": 21.66,
       "total_points": 102.1
+    },
+    {
+      "name": "Dominic Zvada",
+      "playerId": 5082424,
+      "position": "K",
+      "eligible_slots": [
+        "Rookie",
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NYG",
+      "injury_status": "ACTIVE",
+      "percent_owned": 23.98,
+      "percent_started": 14.84,
+      "projected_total_points": 0.0,
+      "total_points": 109.0
     },
     {
       "name": "Jalen Hurts",
@@ -747,8 +747,8 @@
       ],
       "pro_team": "PHI",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 23.17,
-      "percent_started": 8.89,
+      "percent_owned": 23.16,
+      "percent_started": 8.88,
       "projected_total_points": 0.0,
       "total_points": 80.02
     },
@@ -768,8 +768,8 @@
       ],
       "pro_team": "WSH",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 22.62,
-      "percent_started": 1.6,
+      "percent_owned": 22.55,
+      "percent_started": 1.61,
       "projected_total_points": 28.47,
       "total_points": 115.6
     },
@@ -789,29 +789,10 @@
       ],
       "pro_team": "NYJ",
       "injury_status": "ACTIVE",
-      "percent_owned": 21.55,
-      "percent_started": 1.75,
+      "percent_owned": 21.42,
+      "percent_started": 1.73,
       "projected_total_points": 22.12,
       "total_points": 69.9
-    },
-    {
-      "name": "Sione Vaki",
-      "playerId": 4912274,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "DET",
-      "injury_status": "ACTIVE",
-      "percent_owned": 19.21,
-      "percent_started": 2.1,
-      "projected_total_points": 7.37,
-      "total_points": 50.3
     },
     {
       "name": "Chargers D/ST",
@@ -824,8 +805,8 @@
       ],
       "pro_team": "LAC",
       "injury_status": [],
-      "percent_owned": 19.06,
-      "percent_started": 14.58,
+      "percent_owned": 20.12,
+      "percent_started": 15.73,
       "projected_total_points": 13.07,
       "total_points": 61.0
     },
@@ -842,11 +823,30 @@
         "IR"
       ],
       "pro_team": "LV",
-      "injury_status": "ACTIVE",
-      "percent_owned": 18.99,
-      "percent_started": 3.09,
+      "injury_status": "QUESTIONABLE",
+      "percent_owned": 18.9,
+      "percent_started": 3.07,
       "projected_total_points": 22.32,
       "total_points": 114.8
+    },
+    {
+      "name": "Sione Vaki",
+      "playerId": 4912274,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "DET",
+      "injury_status": "ACTIVE",
+      "percent_owned": 18.83,
+      "percent_started": 2.04,
+      "projected_total_points": 7.37,
+      "total_points": 50.3
     },
     {
       "name": "Ryan Flournoy",
@@ -863,8 +863,8 @@
       ],
       "pro_team": "DAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 18.84,
-      "percent_started": 1.7,
+      "percent_owned": 18.77,
+      "percent_started": 1.71,
       "projected_total_points": 24.57,
       "total_points": 120.5
     },
@@ -881,7 +881,7 @@
       "pro_team": "NYG",
       "injury_status": "INJURY_RESERVE",
       "percent_owned": 18.6,
-      "percent_started": 6.06,
+      "percent_started": 6.05,
       "projected_total_points": 0.0,
       "total_points": 27.4
     },
@@ -897,29 +897,10 @@
       ],
       "pro_team": "MIN",
       "injury_status": "ACTIVE",
-      "percent_owned": 18.53,
+      "percent_owned": 18.49,
       "percent_started": 1.95,
       "projected_total_points": 0.0,
       "total_points": 73.58
-    },
-    {
-      "name": "Devin Singletary",
-      "playerId": 4040761,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYG",
-      "injury_status": "ACTIVE",
-      "percent_owned": 18.2,
-      "percent_started": 2.16,
-      "projected_total_points": 0.0,
-      "total_points": 57.1
     },
     {
       "name": "Brian Robinson Jr.",
@@ -935,10 +916,29 @@
       ],
       "pro_team": "ATL",
       "injury_status": "ACTIVE",
-      "percent_owned": 17.71,
-      "percent_started": 0.91,
+      "percent_owned": 18.27,
+      "percent_started": 0.95,
       "projected_total_points": 16.56,
       "total_points": 59.9
+    },
+    {
+      "name": "Devin Singletary",
+      "playerId": 4040761,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NYG",
+      "injury_status": "ACTIVE",
+      "percent_owned": 18.06,
+      "percent_started": 2.14,
+      "projected_total_points": 0.0,
+      "total_points": 57.1
     },
     {
       "name": "Darren Waller",
@@ -954,10 +954,29 @@
       ],
       "pro_team": "CAR",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 17.58,
-      "percent_started": 3.0,
+      "percent_owned": 17.46,
+      "percent_started": 2.96,
       "projected_total_points": 19.28,
       "total_points": 103.0
+    },
+    {
+      "name": "Gunnar Helm",
+      "playerId": 4686728,
+      "position": "TE",
+      "eligible_slots": [
+        "WR/TE",
+        "TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "TEN",
+      "injury_status": "ACTIVE",
+      "percent_owned": 17.1,
+      "percent_started": 11.53,
+      "projected_total_points": 24.3,
+      "total_points": 82.1
     },
     {
       "name": "De'Zhaun Stribling",
@@ -975,29 +994,10 @@
       ],
       "pro_team": "SF",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 16.66,
+      "percent_owned": 16.64,
       "percent_started": 0.1,
       "projected_total_points": 0.0,
       "total_points": 0.0
-    },
-    {
-      "name": "Gunnar Helm",
-      "playerId": 4686728,
-      "position": "TE",
-      "eligible_slots": [
-        "WR/TE",
-        "TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "TEN",
-      "injury_status": "ACTIVE",
-      "percent_owned": 15.62,
-      "percent_started": 10.23,
-      "projected_total_points": 24.3,
-      "total_points": 82.1
     },
     {
       "name": "Jayden Reed",
@@ -1014,7 +1014,7 @@
       ],
       "pro_team": "GB",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 15.35,
+      "percent_owned": 15.34,
       "percent_started": 0.25,
       "projected_total_points": 0.0,
       "total_points": 6.4
@@ -1034,8 +1034,8 @@
       ],
       "pro_team": "SEA",
       "injury_status": "ACTIVE",
-      "percent_owned": 15.21,
-      "percent_started": 2.37,
+      "percent_owned": 15.18,
+      "percent_started": 2.34,
       "projected_total_points": 15.65,
       "total_points": 53.7
     },
@@ -1053,8 +1053,8 @@
       ],
       "pro_team": "WSH",
       "injury_status": "ACTIVE",
-      "percent_owned": 14.6,
-      "percent_started": 3.55,
+      "percent_owned": 14.49,
+      "percent_started": 3.5,
       "projected_total_points": 20.25,
       "total_points": 60.1
     },
@@ -1070,7 +1070,7 @@
       "pro_team": "None",
       "injury_status": "ACTIVE",
       "percent_owned": 14.36,
-      "percent_started": 12.34,
+      "percent_started": 12.33,
       "projected_total_points": 0.0,
       "total_points": 28.0
     },
@@ -1085,29 +1085,10 @@
       ],
       "pro_team": "BAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 13.86,
-      "percent_started": 9.06,
+      "percent_owned": 13.83,
+      "percent_started": 9.08,
       "projected_total_points": 22.84,
       "total_points": 75.0
-    },
-    {
-      "name": "Tyjae Spears",
-      "playerId": 4428557,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "TEN",
-      "injury_status": "INJURY_RESERVE",
-      "percent_owned": 13.59,
-      "percent_started": 0.66,
-      "projected_total_points": 0.0,
-      "total_points": 30.9
     },
     {
       "name": "Audric Estime",
@@ -1123,10 +1104,29 @@
       ],
       "pro_team": "NO",
       "injury_status": "ACTIVE",
-      "percent_owned": 13.58,
-      "percent_started": 2.28,
+      "percent_owned": 13.6,
+      "percent_started": 2.32,
       "projected_total_points": 16.2,
       "total_points": 59.5
+    },
+    {
+      "name": "Tyjae Spears",
+      "playerId": 4428557,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "TEN",
+      "injury_status": "INJURY_RESERVE",
+      "percent_owned": 13.58,
+      "percent_started": 0.65,
+      "projected_total_points": 0.0,
+      "total_points": 30.9
     },
     {
       "name": "Mack Hollins",
@@ -1143,10 +1143,29 @@
       ],
       "pro_team": "NE",
       "injury_status": "ACTIVE",
-      "percent_owned": 13.03,
-      "percent_started": 2.11,
+      "percent_owned": 13.01,
+      "percent_started": 2.16,
       "projected_total_points": 28.2,
       "total_points": 91.3
+    },
+    {
+      "name": "Tank Bigsby",
+      "playerId": 4429013,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PHI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 12.76,
+      "percent_started": 2.65,
+      "projected_total_points": 29.56,
+      "total_points": 18.9
     },
     {
       "name": "Cooper Kupp",
@@ -1163,8 +1182,8 @@
       ],
       "pro_team": "SEA",
       "injury_status": "ACTIVE",
-      "percent_owned": 12.73,
-      "percent_started": 2.32,
+      "percent_owned": 12.71,
+      "percent_started": 2.35,
       "projected_total_points": 22.28,
       "total_points": 108.0
     },
@@ -1183,7 +1202,7 @@
       ],
       "pro_team": "NYJ",
       "injury_status": "ACTIVE",
-      "percent_owned": 12.39,
+      "percent_owned": 12.38,
       "percent_started": 1.79,
       "projected_total_points": 16.55,
       "total_points": 84.2
@@ -1203,8 +1222,8 @@
       ],
       "pro_team": "LV",
       "injury_status": "ACTIVE",
-      "percent_owned": 12.34,
-      "percent_started": 1.6,
+      "percent_owned": 12.32,
+      "percent_started": 1.62,
       "projected_total_points": 18.98,
       "total_points": 59.6
     },
@@ -1219,8 +1238,8 @@
       ],
       "pro_team": "KC",
       "injury_status": "ACTIVE",
-      "percent_owned": 12.05,
-      "percent_started": 9.96,
+      "percent_owned": 11.99,
+      "percent_started": 9.89,
       "projected_total_points": 27.87,
       "total_points": 26.0
     },
@@ -1236,8 +1255,8 @@
       ],
       "pro_team": "GB",
       "injury_status": "ACTIVE",
-      "percent_owned": 11.64,
-      "percent_started": 8.99,
+      "percent_owned": 11.51,
+      "percent_started": 8.83,
       "projected_total_points": 24.92,
       "total_points": 109.0
     },
@@ -1252,8 +1271,8 @@
       ],
       "pro_team": "CLE",
       "injury_status": "ACTIVE",
-      "percent_owned": 11.12,
-      "percent_started": 9.29,
+      "percent_owned": 11.15,
+      "percent_started": 9.31,
       "projected_total_points": 27.21,
       "total_points": 124.0
     },
@@ -1272,7 +1291,7 @@
       ],
       "pro_team": "MIA",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 11.01,
+      "percent_owned": 10.97,
       "percent_started": 0.91,
       "projected_total_points": 0.0,
       "total_points": 99.56
@@ -1292,7 +1311,7 @@
       ],
       "pro_team": "None",
       "injury_status": "ACTIVE",
-      "percent_owned": 10.84,
+      "percent_owned": 10.67,
       "percent_started": 0.08,
       "projected_total_points": 12.14,
       "total_points": 0.0
@@ -1312,8 +1331,8 @@
       ],
       "pro_team": "BUF",
       "injury_status": "ACTIVE",
-      "percent_owned": 9.94,
-      "percent_started": 1.01,
+      "percent_owned": 9.92,
+      "percent_started": 1.02,
       "projected_total_points": 17.99,
       "total_points": 91.0
     },
@@ -1328,8 +1347,8 @@
       ],
       "pro_team": "LV",
       "injury_status": [],
-      "percent_owned": 8.78,
-      "percent_started": 5.26,
+      "percent_owned": 8.65,
+      "percent_started": 5.16,
       "projected_total_points": 9.79,
       "total_points": 56.0
     },
@@ -1345,8 +1364,8 @@
       ],
       "pro_team": "BAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 8.57,
-      "percent_started": 1.69,
+      "percent_owned": 8.55,
+      "percent_started": 1.68,
       "projected_total_points": 35.67,
       "total_points": 178.0
     },
@@ -1362,48 +1381,10 @@
       ],
       "pro_team": "CLE",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 8.26,
-      "percent_started": 1.21,
+      "percent_owned": 8.23,
+      "percent_started": 1.2,
       "projected_total_points": 0.0,
       "total_points": 156.72
-    },
-    {
-      "name": "Tank Bigsby",
-      "playerId": 4429013,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PHI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 7.94,
-      "percent_started": 0.49,
-      "projected_total_points": 29.56,
-      "total_points": 18.9
-    },
-    {
-      "name": "Josh Williams",
-      "playerId": 4568024,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "TB",
-      "injury_status": "ACTIVE",
-      "percent_owned": 7.72,
-      "percent_started": 1.46,
-      "projected_total_points": 13.05,
-      "total_points": 15.9
     },
     {
       "name": "Corey Kiner",
@@ -1419,10 +1400,29 @@
       ],
       "pro_team": "NE",
       "injury_status": "ACTIVE",
-      "percent_owned": 7.69,
+      "percent_owned": 7.65,
       "percent_started": 0.99,
       "projected_total_points": 8.06,
       "total_points": 42.2
+    },
+    {
+      "name": "Josh Williams",
+      "playerId": 4568024,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "TB",
+      "injury_status": "ACTIVE",
+      "percent_owned": 7.57,
+      "percent_started": 1.43,
+      "projected_total_points": 13.05,
+      "total_points": 15.9
     },
     {
       "name": "Dontayvion Wicks",
@@ -1439,7 +1439,7 @@
       ],
       "pro_team": "PHI",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 7.57,
+      "percent_owned": 7.54,
       "percent_started": 0.4,
       "projected_total_points": 0.0,
       "total_points": 53.4
@@ -1456,7 +1456,7 @@
       ],
       "pro_team": "None",
       "injury_status": "ACTIVE",
-      "percent_owned": 7.49,
+      "percent_owned": 7.47,
       "percent_started": 1.11,
       "projected_total_points": 0.0,
       "total_points": 148.74
@@ -1472,10 +1472,30 @@
       ],
       "pro_team": "ARI",
       "injury_status": "ACTIVE",
-      "percent_owned": 7.29,
+      "percent_owned": 7.27,
       "percent_started": 3.43,
       "projected_total_points": 23.03,
       "total_points": 115.0
+    },
+    {
+      "name": "Xavier Restrepo",
+      "playerId": 4431353,
+      "position": "WR",
+      "eligible_slots": [
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "TEN",
+      "injury_status": "ACTIVE",
+      "percent_owned": 6.85,
+      "percent_started": 2.49,
+      "projected_total_points": 26.8,
+      "total_points": 41.7
     },
     {
       "name": "Daniel Jones",
@@ -1489,8 +1509,8 @@
       ],
       "pro_team": "ATL",
       "injury_status": "ACTIVE",
-      "percent_owned": 6.64,
-      "percent_started": 0.78,
+      "percent_owned": 6.66,
+      "percent_started": 0.8,
       "projected_total_points": 43.35,
       "total_points": 90.76
     },
@@ -1505,7 +1525,7 @@
       ],
       "pro_team": "DAL",
       "injury_status": [],
-      "percent_owned": 6.52,
+      "percent_owned": 6.5,
       "percent_started": 2.88,
       "projected_total_points": 9.46,
       "total_points": 17.0
@@ -1525,30 +1545,10 @@
       ],
       "pro_team": "TB",
       "injury_status": "ACTIVE",
-      "percent_owned": 6.32,
+      "percent_owned": 6.31,
       "percent_started": 0.12,
       "projected_total_points": 15.36,
       "total_points": 15.7
-    },
-    {
-      "name": "Xavier Restrepo",
-      "playerId": 4431353,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "TEN",
-      "injury_status": "ACTIVE",
-      "percent_owned": 6.13,
-      "percent_started": 2.05,
-      "projected_total_points": 26.8,
-      "total_points": 41.7
     },
     {
       "name": "Terrance Ferguson",
@@ -1564,7 +1564,7 @@
       ],
       "pro_team": "LAR",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 6.03,
+      "percent_owned": 6.02,
       "percent_started": 0.29,
       "projected_total_points": 0.0,
       "total_points": 19.3
@@ -1584,8 +1584,8 @@
       ],
       "pro_team": "PHI",
       "injury_status": "OUT",
-      "percent_owned": 5.61,
-      "percent_started": 0.9,
+      "percent_owned": 5.56,
+      "percent_started": 0.88,
       "projected_total_points": 14.22,
       "total_points": 82.5
     },
@@ -1604,8 +1604,8 @@
       ],
       "pro_team": "WSH",
       "injury_status": "DOUBTFUL",
-      "percent_owned": 5.52,
-      "percent_started": 0.71,
+      "percent_owned": 5.47,
+      "percent_started": 0.69,
       "projected_total_points": 8.95,
       "total_points": 82.8
     },
@@ -1623,10 +1623,43 @@
       ],
       "pro_team": "LAC",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 5.36,
+      "percent_owned": 5.34,
       "percent_started": 0.49,
       "projected_total_points": 7.56,
       "total_points": 61.5
+    },
+    {
+      "name": "Joey Slye",
+      "playerId": 3124084,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "TEN",
+      "injury_status": "ACTIVE",
+      "percent_owned": 5.15,
+      "percent_started": 4.02,
+      "projected_total_points": 25.34,
+      "total_points": 114.0
+    },
+    {
+      "name": "Malik Willis",
+      "playerId": 4242512,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "MIA",
+      "injury_status": "ACTIVE",
+      "percent_owned": 5.14,
+      "percent_started": 0.78,
+      "projected_total_points": 42.19,
+      "total_points": 117.24
     },
     {
       "name": "Kalif Raymond",
@@ -1643,27 +1676,10 @@
       ],
       "pro_team": "CHI",
       "injury_status": "ACTIVE",
-      "percent_owned": 5.15,
-      "percent_started": 1.13,
+      "percent_owned": 5.14,
+      "percent_started": 1.12,
       "projected_total_points": 22.37,
       "total_points": 104.0
-    },
-    {
-      "name": "Malik Willis",
-      "playerId": 4242512,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "MIA",
-      "injury_status": "ACTIVE",
-      "percent_owned": 5.13,
-      "percent_started": 0.75,
-      "projected_total_points": 42.19,
-      "total_points": 117.24
     },
     {
       "name": "Eli Raridon",
@@ -1680,26 +1696,27 @@
       ],
       "pro_team": "NE",
       "injury_status": "ACTIVE",
-      "percent_owned": 5.01,
-      "percent_started": 1.85,
+      "percent_owned": 5.05,
+      "percent_started": 1.89,
       "projected_total_points": 21.69,
       "total_points": 92.6
     },
     {
-      "name": "Joey Slye",
-      "playerId": 3124084,
-      "position": "K",
+      "name": "Spencer Rattler",
+      "playerId": 4426339,
+      "position": "QB",
       "eligible_slots": [
-        "K",
+        "QB",
+        "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "TEN",
+      "pro_team": "NO",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.99,
-      "percent_started": 3.87,
-      "projected_total_points": 25.34,
-      "total_points": 114.0
+      "percent_owned": 4.96,
+      "percent_started": 2.9,
+      "projected_total_points": 17.45,
+      "total_points": 57.78
     },
     {
       "name": "Michael Penix Jr.",
@@ -1713,26 +1730,10 @@
       ],
       "pro_team": "ATL",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 4.86,
+      "percent_owned": 4.84,
       "percent_started": 0.57,
       "projected_total_points": 0.0,
       "total_points": 115.3
-    },
-    {
-      "name": "Jake Elliott",
-      "playerId": 3050478,
-      "position": "K",
-      "eligible_slots": [
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PHI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 4.83,
-      "percent_started": 2.83,
-      "projected_total_points": 16.31,
-      "total_points": 87.0
     },
     {
       "name": "Ryan Fitzgerald",
@@ -1746,9 +1747,25 @@
       "pro_team": "CAR",
       "injury_status": "ACTIVE",
       "percent_owned": 4.83,
-      "percent_started": 3.48,
+      "percent_started": 3.47,
       "projected_total_points": 23.45,
       "total_points": 116.0
+    },
+    {
+      "name": "Jake Elliott",
+      "playerId": 3050478,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PHI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 4.82,
+      "percent_started": 2.82,
+      "projected_total_points": 16.31,
+      "total_points": 87.0
     },
     {
       "name": "Greg Dulcich",
@@ -1764,8 +1781,8 @@
       ],
       "pro_team": "MIA",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.82,
-      "percent_started": 1.76,
+      "percent_owned": 4.79,
+      "percent_started": 1.75,
       "projected_total_points": 22.25,
       "total_points": 90.6
     },
@@ -1780,8 +1797,8 @@
       ],
       "pro_team": "IND",
       "injury_status": [],
-      "percent_owned": 4.73,
-      "percent_started": 2.12,
+      "percent_owned": 4.7,
+      "percent_started": 2.1,
       "projected_total_points": 13.87,
       "total_points": 56.0
     },
@@ -1799,27 +1816,10 @@
       ],
       "pro_team": "NYG",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.64,
-      "percent_started": 0.47,
+      "percent_owned": 4.69,
+      "percent_started": 0.49,
       "projected_total_points": 25.18,
       "total_points": 47.2
-    },
-    {
-      "name": "Spencer Rattler",
-      "playerId": 4426339,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NO",
-      "injury_status": "ACTIVE",
-      "percent_owned": 4.63,
-      "percent_started": 2.64,
-      "projected_total_points": 17.45,
-      "total_points": 57.78
     },
     {
       "name": "Seth McGowan",
@@ -1836,8 +1836,8 @@
       ],
       "pro_team": "IND",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.44,
-      "percent_started": 0.29,
+      "percent_owned": 4.43,
+      "percent_started": 0.3,
       "projected_total_points": 11.89,
       "total_points": 59.7
     },
@@ -1855,7 +1855,7 @@
       ],
       "pro_team": "PHI",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.44,
+      "percent_owned": 4.42,
       "percent_started": 0.45,
       "projected_total_points": 0.0,
       "total_points": 30.0
@@ -1875,29 +1875,10 @@
       ],
       "pro_team": "TEN",
       "injury_status": "ACTIVE",
-      "percent_owned": 4.09,
-      "percent_started": 0.38,
+      "percent_owned": 4.1,
+      "percent_started": 0.39,
       "projected_total_points": 13.67,
       "total_points": 37.0
-    },
-    {
-      "name": "Bam Knight",
-      "playerId": 4427728,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "ARI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 3.98,
-      "percent_started": 0.63,
-      "projected_total_points": 2.7,
-      "total_points": 41.3
     },
     {
       "name": "Darnell Washington",
@@ -1913,10 +1894,29 @@
       ],
       "pro_team": "PIT",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.98,
-      "percent_started": 1.06,
+      "percent_owned": 3.97,
+      "percent_started": 1.05,
       "projected_total_points": 11.76,
       "total_points": 79.1
+    },
+    {
+      "name": "Bam Knight",
+      "playerId": 4427728,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "ARI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 3.94,
+      "percent_started": 0.61,
+      "projected_total_points": 2.7,
+      "total_points": 41.3
     },
     {
       "name": "Ja'Kobi Lane",
@@ -1934,10 +1934,27 @@
       ],
       "pro_team": "BAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.69,
-      "percent_started": 0.35,
+      "percent_owned": 3.7,
+      "percent_started": 0.36,
       "projected_total_points": 24.36,
       "total_points": 48.3
+    },
+    {
+      "name": "Tommy DeVito",
+      "playerId": 4240391,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NE",
+      "injury_status": "QUESTIONABLE",
+      "percent_owned": 3.66,
+      "percent_started": 1.45,
+      "projected_total_points": 49.5,
+      "total_points": 65.02
     },
     {
       "name": "Tyreek Hill",
@@ -1954,43 +1971,10 @@
       ],
       "pro_team": "None",
       "injury_status": "SUSPENSION",
-      "percent_owned": 3.58,
+      "percent_owned": 3.56,
       "percent_started": 0.09,
       "projected_total_points": 0,
       "total_points": 0.0
-    },
-    {
-      "name": "Tommy DeVito",
-      "playerId": 4240391,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NE",
-      "injury_status": "QUESTIONABLE",
-      "percent_owned": 3.56,
-      "percent_started": 1.37,
-      "projected_total_points": 49.5,
-      "total_points": 65.02
-    },
-    {
-      "name": "Brandon McManus",
-      "playerId": 16339,
-      "position": "K",
-      "eligible_slots": [
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "LAR",
-      "injury_status": "ACTIVE",
-      "percent_owned": 3.51,
-      "percent_started": 2.87,
-      "projected_total_points": 23.85,
-      "total_points": 69.0
     },
     {
       "name": "Mason Taylor",
@@ -2006,10 +1990,26 @@
       ],
       "pro_team": "NYJ",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.48,
-      "percent_started": 1.0,
+      "percent_owned": 3.46,
+      "percent_started": 0.98,
       "projected_total_points": 21.03,
       "total_points": 88.3
+    },
+    {
+      "name": "Brandon McManus",
+      "playerId": 16339,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "LAR",
+      "injury_status": "ACTIVE",
+      "percent_owned": 3.43,
+      "percent_started": 2.78,
+      "projected_total_points": 23.85,
+      "total_points": 69.0
     },
     {
       "name": "Kendre Miller",
@@ -2045,8 +2045,8 @@
       ],
       "pro_team": "CHI",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.19,
-      "percent_started": 0.96,
+      "percent_owned": 3.13,
+      "percent_started": 0.91,
       "projected_total_points": 4.45,
       "total_points": 30.6
     },
@@ -2065,7 +2065,7 @@
       ],
       "pro_team": "LAR",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.06,
+      "percent_owned": 3.05,
       "percent_started": 0.23,
       "projected_total_points": 6.71,
       "total_points": 30.9
@@ -2085,27 +2085,10 @@
       ],
       "pro_team": "HOU",
       "injury_status": "ACTIVE",
-      "percent_owned": 3.01,
+      "percent_owned": 2.99,
       "percent_started": 0.17,
       "projected_total_points": 0.0,
       "total_points": 74.9
-    },
-    {
-      "name": "Mason Rudolph",
-      "playerId": 3116407,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PIT",
-      "injury_status": "OUT",
-      "percent_owned": 2.94,
-      "percent_started": 0.99,
-      "projected_total_points": 0.0,
-      "total_points": 48.5
     },
     {
       "name": "Roman Wilson",
@@ -2122,48 +2105,27 @@
       ],
       "pro_team": "PIT",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.91,
+      "percent_owned": 2.89,
       "percent_started": 0.22,
       "projected_total_points": 7.18,
       "total_points": 63.9
     },
     {
-      "name": "Will Shipley",
-      "playerId": 4431545,
-      "position": "RB",
+      "name": "Mason Rudolph",
+      "playerId": 3116407,
+      "position": "QB",
       "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
+        "QB",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "PHI",
+      "pro_team": "PIT",
       "injury_status": "OUT",
-      "percent_owned": 2.85,
-      "percent_started": 0.32,
-      "projected_total_points": 14.59,
-      "total_points": 30.1
-    },
-    {
-      "name": "Ty Johnson",
-      "playerId": 3915411,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "BUF",
-      "injury_status": "ACTIVE",
-      "percent_owned": 2.77,
-      "percent_started": 0.64,
-      "projected_total_points": 16.37,
-      "total_points": 64.6
+      "percent_owned": 2.89,
+      "percent_started": 0.95,
+      "projected_total_points": 0.0,
+      "total_points": 48.5
     },
     {
       "name": "Reggie Virgil",
@@ -2181,10 +2143,48 @@
       ],
       "pro_team": "ARI",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.68,
-      "percent_started": 0.58,
+      "percent_owned": 2.85,
+      "percent_started": 0.65,
       "projected_total_points": 28.07,
       "total_points": 52.7
+    },
+    {
+      "name": "Will Shipley",
+      "playerId": 4431545,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PHI",
+      "injury_status": "OUT",
+      "percent_owned": 2.78,
+      "percent_started": 0.31,
+      "projected_total_points": 14.59,
+      "total_points": 30.1
+    },
+    {
+      "name": "Ty Johnson",
+      "playerId": 3915411,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "BUF",
+      "injury_status": "ACTIVE",
+      "percent_owned": 2.76,
+      "percent_started": 0.64,
+      "projected_total_points": 16.37,
+      "total_points": 64.6
     },
     {
       "name": "Jaylin Noel",
@@ -2218,7 +2218,7 @@
       ],
       "pro_team": "SEA",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 2.64,
+      "percent_owned": 2.63,
       "percent_started": 0.26,
       "projected_total_points": 0.0,
       "total_points": 62.38
@@ -2238,8 +2238,8 @@
       ],
       "pro_team": "LAC",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 2.57,
-      "percent_started": 0.28,
+      "percent_owned": 2.56,
+      "percent_started": 0.27,
       "projected_total_points": 19.7,
       "total_points": 80.2
     },
@@ -2257,7 +2257,7 @@
       ],
       "pro_team": "BUF",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.46,
+      "percent_owned": 2.45,
       "percent_started": 0.52,
       "projected_total_points": 11.72,
       "total_points": 39.3
@@ -2276,7 +2276,7 @@
       ],
       "pro_team": "GB",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.43,
+      "percent_owned": 2.41,
       "percent_started": 0.23,
       "projected_total_points": 2.94,
       "total_points": 33.1
@@ -2302,21 +2302,23 @@
       "total_points": 37.4
     },
     {
-      "name": "Mac Jones",
-      "playerId": 4241464,
-      "position": "QB",
+      "name": "Jawhar Jordan",
+      "playerId": 4429939,
+      "position": "RB",
       "eligible_slots": [
-        "QB",
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "SF",
+      "pro_team": "HOU",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.24,
-      "percent_started": 0.09,
-      "projected_total_points": 0.0,
-      "total_points": 16.2
+      "percent_owned": 2.25,
+      "percent_started": 0.69,
+      "projected_total_points": 25.01,
+      "total_points": 20.6
     },
     {
       "name": "Roschon Johnson",
@@ -2338,23 +2340,21 @@
       "total_points": 31.9
     },
     {
-      "name": "Jawhar Jordan",
-      "playerId": 4429939,
-      "position": "RB",
+      "name": "Mac Jones",
+      "playerId": 4241464,
+      "position": "QB",
       "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
+        "QB",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "HOU",
+      "pro_team": "SF",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.24,
-      "percent_started": 0.68,
-      "projected_total_points": 25.01,
-      "total_points": 20.6
+      "percent_owned": 2.22,
+      "percent_started": 0.09,
+      "projected_total_points": 0.0,
+      "total_points": 16.2
     },
     {
       "name": "Evan Engram",
@@ -2371,7 +2371,7 @@
       "pro_team": "DEN",
       "injury_status": "ACTIVE",
       "percent_owned": 2.21,
-      "percent_started": 0.61,
+      "percent_started": 0.6,
       "projected_total_points": 12.36,
       "total_points": 68.1
     },
@@ -2409,29 +2409,10 @@
       ],
       "pro_team": "TEN",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 2.14,
+      "percent_owned": 2.13,
       "percent_started": 0.12,
       "projected_total_points": 0.0,
       "total_points": 51.7
-    },
-    {
-      "name": "Emari Demercado",
-      "playerId": 4362478,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "HOU",
-      "injury_status": "ACTIVE",
-      "percent_owned": 2.11,
-      "percent_started": 0.16,
-      "projected_total_points": 0.0,
-      "total_points": 12.3
     },
     {
       "name": "Jahan Dotson",
@@ -2448,10 +2429,29 @@
       ],
       "pro_team": "ATL",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.1,
+      "percent_owned": 2.11,
       "percent_started": 0.26,
       "projected_total_points": 21.06,
       "total_points": 92.3
+    },
+    {
+      "name": "Emari Demercado",
+      "playerId": 4362478,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "HOU",
+      "injury_status": "ACTIVE",
+      "percent_owned": 2.1,
+      "percent_started": 0.16,
+      "projected_total_points": 0.0,
+      "total_points": 12.3
     },
     {
       "name": "Andrei Iosivas",
@@ -2468,27 +2468,10 @@
       ],
       "pro_team": "CIN",
       "injury_status": "ACTIVE",
-      "percent_owned": 2.0,
+      "percent_owned": 1.99,
       "percent_started": 0.22,
       "projected_total_points": 8.46,
       "total_points": 21.7
-    },
-    {
-      "name": "Jameis Winston",
-      "playerId": 2969939,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYG",
-      "injury_status": "ACTIVE",
-      "percent_owned": 1.89,
-      "percent_started": 0.32,
-      "projected_total_points": 6.47,
-      "total_points": 90.62
     },
     {
       "name": "Isaac TeSlaa",
@@ -2505,10 +2488,43 @@
       ],
       "pro_team": "DET",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.88,
+      "percent_owned": 1.96,
       "percent_started": 0.28,
       "projected_total_points": 14.45,
       "total_points": 55.3
+    },
+    {
+      "name": "Jameis Winston",
+      "playerId": 2969939,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NYG",
+      "injury_status": "ACTIVE",
+      "percent_owned": 1.88,
+      "percent_started": 0.32,
+      "projected_total_points": 6.47,
+      "total_points": 90.62
+    },
+    {
+      "name": "Dolphins D/ST",
+      "playerId": -16015,
+      "position": "D/ST",
+      "eligible_slots": [
+        "D/ST",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "MIA",
+      "injury_status": [],
+      "percent_owned": 1.88,
+      "percent_started": 1.15,
+      "projected_total_points": 12.88,
+      "total_points": 45.0
     },
     {
       "name": "Jauan Jennings",
@@ -2545,22 +2561,6 @@
       "percent_started": 0.9,
       "projected_total_points": 9.98,
       "total_points": 32.0
-    },
-    {
-      "name": "Dolphins D/ST",
-      "playerId": -16015,
-      "position": "D/ST",
-      "eligible_slots": [
-        "D/ST",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "MIA",
-      "injury_status": [],
-      "percent_owned": 1.82,
-      "percent_started": 1.08,
-      "projected_total_points": 12.88,
-      "total_points": 45.0
     },
     {
       "name": "Ricky Pearsall",
@@ -2631,30 +2631,10 @@
       ],
       "pro_team": "None",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.65,
+      "percent_owned": 1.67,
       "percent_started": 0.04,
       "projected_total_points": 6.36,
       "total_points": 0.0
-    },
-    {
-      "name": "Kaytron Allen",
-      "playerId": 4685246,
-      "position": "RB",
-      "eligible_slots": [
-        "Rookie",
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "MIA",
-      "injury_status": "ACTIVE",
-      "percent_owned": 1.58,
-      "percent_started": 0.43,
-      "projected_total_points": 3.74,
-      "total_points": 21.5
     },
     {
       "name": "Dohnte Meyers",
@@ -2672,9 +2652,29 @@
       "pro_team": "CIN",
       "injury_status": "ACTIVE",
       "percent_owned": 1.58,
-      "percent_started": 0.6,
+      "percent_started": 0.59,
       "projected_total_points": 7.76,
       "total_points": 62.4
+    },
+    {
+      "name": "Kaytron Allen",
+      "playerId": 4685246,
+      "position": "RB",
+      "eligible_slots": [
+        "Rookie",
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "MIA",
+      "injury_status": "ACTIVE",
+      "percent_owned": 1.54,
+      "percent_started": 0.4,
+      "projected_total_points": 3.74,
+      "total_points": 21.5
     },
     {
       "name": "Jayden Higgins",
@@ -2707,8 +2707,8 @@
       ],
       "pro_team": "ATL",
       "injury_status": [],
-      "percent_owned": 1.49,
-      "percent_started": 0.77,
+      "percent_owned": 1.5,
+      "percent_started": 0.79,
       "projected_total_points": 12.76,
       "total_points": 53.0
     },
@@ -2726,26 +2726,10 @@
       ],
       "pro_team": "GB",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.47,
+      "percent_owned": 1.48,
       "percent_started": 0.25,
       "projected_total_points": 16.63,
       "total_points": 44.1
-    },
-    {
-      "name": "Michael Badgley",
-      "playerId": 3123052,
-      "position": "K",
-      "eligible_slots": [
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PIT",
-      "injury_status": "ACTIVE",
-      "percent_owned": 1.46,
-      "percent_started": 1.2,
-      "projected_total_points": 0.0,
-      "total_points": 7.0
     },
     {
       "name": "George Holani",
@@ -2767,6 +2751,22 @@
       "total_points": 36.5
     },
     {
+      "name": "Michael Badgley",
+      "playerId": 3123052,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PIT",
+      "injury_status": "ACTIVE",
+      "percent_owned": 1.41,
+      "percent_started": 1.13,
+      "projected_total_points": 0.0,
+      "total_points": 7.0
+    },
+    {
       "name": "Jack Bech",
       "playerId": 4603186,
       "position": "WR",
@@ -2781,27 +2781,10 @@
       ],
       "pro_team": "LV",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.41,
+      "percent_owned": 1.4,
       "percent_started": 0.06,
       "projected_total_points": 12.03,
       "total_points": 52.2
-    },
-    {
-      "name": "Kedon Slovis",
-      "playerId": 4428512,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "ARI",
-      "injury_status": "QUESTIONABLE",
-      "percent_owned": 1.35,
-      "percent_started": 0.49,
-      "projected_total_points": 0.0,
-      "total_points": 30.86
     },
     {
       "name": "Andy Borregales",
@@ -2814,8 +2797,8 @@
       ],
       "pro_team": "NE",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.32,
-      "percent_started": 0.87,
+      "percent_owned": 1.35,
+      "percent_started": 0.9,
       "projected_total_points": 23.7,
       "total_points": 108.0
     },
@@ -2835,9 +2818,26 @@
       "pro_team": "MIN",
       "injury_status": "ACTIVE",
       "percent_owned": 1.32,
-      "percent_started": 0.46,
+      "percent_started": 0.47,
       "projected_total_points": 10.07,
       "total_points": 47.1
+    },
+    {
+      "name": "Kedon Slovis",
+      "playerId": 4428512,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "ARI",
+      "injury_status": "QUESTIONABLE",
+      "percent_owned": 1.32,
+      "percent_started": 0.46,
+      "projected_total_points": 0.0,
+      "total_points": 30.86
     },
     {
       "name": "KaVontae Turpin",
@@ -2854,8 +2854,8 @@
       ],
       "pro_team": "DAL",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.28,
-      "percent_started": 0.5,
+      "percent_owned": 1.29,
+      "percent_started": 0.52,
       "projected_total_points": 11.55,
       "total_points": 37.2
     },
@@ -2874,7 +2874,7 @@
       ],
       "pro_team": "TB",
       "injury_status": "ACTIVE",
-      "percent_owned": 1.28,
+      "percent_owned": 1.27,
       "percent_started": 0.13,
       "projected_total_points": 9.25,
       "total_points": 54.2
@@ -2952,7 +2952,7 @@
       "pro_team": "MIA",
       "injury_status": "ACTIVE",
       "percent_owned": 1.01,
-      "percent_started": 0.16,
+      "percent_started": 0.17,
       "projected_total_points": 23.02,
       "total_points": 57.3
     },
@@ -2969,32 +2969,11 @@
         "IR"
       ],
       "pro_team": "LAC",
-      "injury_status": "ACTIVE",
+      "injury_status": "QUESTIONABLE",
       "percent_owned": 1.01,
-      "percent_started": 0.23,
+      "percent_started": 0.22,
       "projected_total_points": 17.96,
       "total_points": 40.8
-    },
-    {
-      "name": "Zavion Thomas",
-      "playerId": 4869748,
-      "position": "WR",
-      "eligible_slots": [
-        "Rookie",
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "CHI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.99,
-      "percent_started": 0.39,
-      "projected_total_points": 9.09,
-      "total_points": 37.6
     },
     {
       "name": "Demarcus Robinson",
@@ -3015,6 +2994,27 @@
       "percent_started": 0.09,
       "projected_total_points": 4.03,
       "total_points": 27.2
+    },
+    {
+      "name": "Zavion Thomas",
+      "playerId": 4869748,
+      "position": "WR",
+      "eligible_slots": [
+        "Rookie",
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "CHI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.98,
+      "percent_started": 0.39,
+      "projected_total_points": 9.09,
+      "total_points": 37.6
     },
     {
       "name": "Oronde Gadsden",
@@ -3076,6 +3076,26 @@
       "total_points": 0.0
     },
     {
+      "name": "Savion Williams",
+      "playerId": 4431487,
+      "position": "WR",
+      "eligible_slots": [
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "GB",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.87,
+      "percent_started": 0.25,
+      "projected_total_points": 28.32,
+      "total_points": 63.6
+    },
+    {
       "name": "Efton Chism III",
       "playerId": 4695193,
       "position": "WR",
@@ -3096,26 +3116,6 @@
       "total_points": 50.84
     },
     {
-      "name": "Savion Williams",
-      "playerId": 4431487,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "GB",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.83,
-      "percent_started": 0.23,
-      "projected_total_points": 28.32,
-      "total_points": 63.6
-    },
-    {
       "name": "Simi Fehoko",
       "playerId": 4360739,
       "position": "WR",
@@ -3130,7 +3130,7 @@
       ],
       "pro_team": "ARI",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.83,
+      "percent_owned": 0.82,
       "percent_started": 0.1,
       "projected_total_points": 18.53,
       "total_points": 28.4
@@ -3149,7 +3149,7 @@
       ],
       "pro_team": "None",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.83,
+      "percent_owned": 0.82,
       "percent_started": 0.12,
       "projected_total_points": 0.0,
       "total_points": 22.0
@@ -3185,8 +3185,8 @@
       ],
       "pro_team": "PHI",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.76,
-      "percent_started": 0.15,
+      "percent_owned": 0.77,
+      "percent_started": 0.16,
       "projected_total_points": 34.57,
       "total_points": 32.76
     },
@@ -3203,46 +3203,10 @@
       ],
       "pro_team": "ARI",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.74,
-      "percent_started": 0.14,
+      "percent_owned": 0.76,
+      "percent_started": 0.15,
       "projected_total_points": 41.97,
       "total_points": 12.96
-    },
-    {
-      "name": "Andy Dalton",
-      "playerId": 14012,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "ATL",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.74,
-      "percent_started": 0.25,
-      "projected_total_points": 0.0,
-      "total_points": 50.68
-    },
-    {
-      "name": "Jonnu Smith",
-      "playerId": 3054212,
-      "position": "TE",
-      "eligible_slots": [
-        "WR/TE",
-        "TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "GB",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.73,
-      "percent_started": 0.3,
-      "projected_total_points": 16.5,
-      "total_points": 18.7
     },
     {
       "name": "Isaiah Davis",
@@ -3281,6 +3245,42 @@
       "total_points": 54.62
     },
     {
+      "name": "Jonnu Smith",
+      "playerId": 3054212,
+      "position": "TE",
+      "eligible_slots": [
+        "WR/TE",
+        "TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "GB",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.72,
+      "percent_started": 0.29,
+      "projected_total_points": 16.5,
+      "total_points": 18.7
+    },
+    {
+      "name": "Andy Dalton",
+      "playerId": 14012,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "ATL",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.72,
+      "percent_started": 0.23,
+      "projected_total_points": 0.0,
+      "total_points": 50.68
+    },
+    {
       "name": "Odell Beckham Jr.",
       "playerId": 16733,
       "position": "WR",
@@ -3312,7 +3312,7 @@
       ],
       "pro_team": "MIA",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.67,
+      "percent_owned": 0.66,
       "percent_started": 0.14,
       "projected_total_points": 0.0,
       "total_points": 54.44
@@ -3333,10 +3333,27 @@
       ],
       "pro_team": "KC",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.66,
+      "percent_owned": 0.65,
       "percent_started": 0.1,
       "projected_total_points": 15.48,
       "total_points": 49.7
+    },
+    {
+      "name": "Will Howard",
+      "playerId": 4429955,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PIT",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.62,
+      "percent_started": 0.24,
+      "projected_total_points": 40.23,
+      "total_points": 0.0
     },
     {
       "name": "Charlie Smyth",
@@ -3349,30 +3366,10 @@
       ],
       "pro_team": "NO",
       "injury_status": "ACTIVE",
-      "percent_owned": 0.61,
-      "percent_started": 0.42,
+      "percent_owned": 0.62,
+      "percent_started": 0.43,
       "projected_total_points": 24.32,
       "total_points": 51.0
-    },
-    {
-      "name": "Anthony Gould",
-      "playerId": 4429684,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "IND",
-      "injury_status": "QUESTIONABLE",
-      "percent_owned": 0.58,
-      "percent_started": 0.21,
-      "projected_total_points": 21.94,
-      "total_points": 37.7
     },
     {
       "name": "Nate Boerkircher",
@@ -3431,6 +3428,26 @@
       "total_points": 81.0
     },
     {
+      "name": "Anthony Gould",
+      "playerId": 4429684,
+      "position": "WR",
+      "eligible_slots": [
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "IND",
+      "injury_status": "QUESTIONABLE",
+      "percent_owned": 0.56,
+      "percent_started": 0.2,
+      "projected_total_points": 21.94,
+      "total_points": 37.7
+    },
+    {
       "name": "Kendrick Bourne",
       "playerId": 3045523,
       "position": "WR",
@@ -3471,23 +3488,6 @@
       "total_points": 56.5
     },
     {
-      "name": "Will Howard",
-      "playerId": 4429955,
-      "position": "QB",
-      "eligible_slots": [
-        "QB",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PIT",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.55,
-      "percent_started": 0.2,
-      "projected_total_points": 40.23,
-      "total_points": 0.0
-    },
-    {
       "name": "Marvin Mims Jr.",
       "playerId": 4686472,
       "position": "WR",
@@ -3518,7 +3518,7 @@
       ],
       "pro_team": "LAR",
       "injury_status": "INJURY_RESERVE",
-      "percent_owned": 0.49,
+      "percent_owned": 0.48,
       "percent_started": 0.14,
       "projected_total_points": 0.0,
       "total_points": 4.0
@@ -3578,9 +3578,28 @@
       "pro_team": "DET",
       "injury_status": "ACTIVE",
       "percent_owned": 0.46,
-      "percent_started": 0.12,
+      "percent_started": 0.11,
       "projected_total_points": 0.0,
       "total_points": 2.7
+    },
+    {
+      "name": "Kyle Juszczyk",
+      "playerId": 16002,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "SF",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.44,
+      "percent_started": 0.13,
+      "projected_total_points": 8.73,
+      "total_points": 49.0
     },
     {
       "name": "Jordan James",
@@ -3602,25 +3621,6 @@
       "total_points": 8.0
     },
     {
-      "name": "Kyle Juszczyk",
-      "playerId": 16002,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "SF",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.43,
-      "percent_started": 0.13,
-      "projected_total_points": 8.73,
-      "total_points": 49.0
-    },
-    {
       "name": "Carson Wentz",
       "playerId": 2573079,
       "position": "QB",
@@ -3631,7 +3631,7 @@
         "IR"
       ],
       "pro_team": "MIN",
-      "injury_status": "QUESTIONABLE",
+      "injury_status": "ACTIVE",
       "percent_owned": 0.43,
       "percent_started": 0.08,
       "projected_total_points": 0.0,
@@ -3676,26 +3676,6 @@
       "total_points": 27.5
     },
     {
-      "name": "Xavier Gipson",
-      "playerId": 4427278,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYG",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.4,
-      "percent_started": 0.16,
-      "projected_total_points": 5.29,
-      "total_points": 23.8
-    },
-    {
       "name": "Jalon Daniels",
       "playerId": 4596472,
       "position": "QB",
@@ -3714,21 +3694,24 @@
       "total_points": 35.04
     },
     {
-      "name": "Tyler Huntley",
-      "playerId": 4035671,
-      "position": "QB",
+      "name": "Xavier Gipson",
+      "playerId": 4427278,
+      "position": "WR",
       "eligible_slots": [
-        "QB",
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "BAL",
-      "injury_status": "INJURY_RESERVE",
+      "pro_team": "NYG",
+      "injury_status": "ACTIVE",
       "percent_owned": 0.39,
-      "percent_started": 0.06,
-      "projected_total_points": 0.0,
-      "total_points": 54.68
+      "percent_started": 0.16,
+      "projected_total_points": 5.29,
+      "total_points": 23.8
     },
     {
       "name": "Max Hurleman",
@@ -3786,9 +3769,26 @@
       "pro_team": "NE",
       "injury_status": "ACTIVE",
       "percent_owned": 0.38,
-      "percent_started": 0.04,
+      "percent_started": 0.05,
       "projected_total_points": 7.98,
       "total_points": 41.3
+    },
+    {
+      "name": "Tyler Huntley",
+      "playerId": 4035671,
+      "position": "QB",
+      "eligible_slots": [
+        "QB",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "BAL",
+      "injury_status": "INJURY_RESERVE",
+      "percent_owned": 0.38,
+      "percent_started": 0.06,
+      "projected_total_points": 0.0,
+      "total_points": 54.68
     },
     {
       "name": "Malik Davis",
@@ -3826,6 +3826,22 @@
       "total_points": 56.0
     },
     {
+      "name": "Ben Sauls",
+      "playerId": 4566158,
+      "position": "K",
+      "eligible_slots": [
+        "K",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "NYG",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.36,
+      "percent_started": 0.28,
+      "projected_total_points": 26.98,
+      "total_points": 2.0
+    },
+    {
       "name": "Quinn Ewers",
       "playerId": 4889929,
       "position": "QB",
@@ -3837,26 +3853,10 @@
       ],
       "pro_team": "JAX",
       "injury_status": "QUESTIONABLE",
-      "percent_owned": 0.36,
-      "percent_started": 0.16,
+      "percent_owned": 0.35,
+      "percent_started": 0.14,
       "projected_total_points": 0.0,
       "total_points": 2.22
-    },
-    {
-      "name": "Ben Sauls",
-      "playerId": 4566158,
-      "position": "K",
-      "eligible_slots": [
-        "K",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "NYG",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.35,
-      "percent_started": 0.28,
-      "projected_total_points": 26.98,
-      "total_points": 2.0
     },
     {
       "name": "Jaleel McLaughlin",
@@ -3893,7 +3893,7 @@
       "pro_team": "SEA",
       "injury_status": "ACTIVE",
       "percent_owned": 0.32,
-      "percent_started": 0.04,
+      "percent_started": 0.05,
       "projected_total_points": 2.64,
       "total_points": 31.4
     },
@@ -4088,23 +4088,23 @@
       "total_points": 51.0
     },
     {
-      "name": "Zach Ertz",
-      "playerId": 15835,
-      "position": "TE",
+      "name": "Trevor Etienne",
+      "playerId": 4685350,
+      "position": "RB",
       "eligible_slots": [
-        "WR/TE",
-        "TE",
+        "RB",
+        "RB/WR",
         "RB/WR/TE",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "PHI",
+      "pro_team": "CAR",
       "injury_status": "ACTIVE",
       "percent_owned": 0.27,
-      "percent_started": 0.08,
-      "projected_total_points": 4.26,
-      "total_points": 16.4
+      "percent_started": 0.09,
+      "projected_total_points": 0.35,
+      "total_points": 10.6
     },
     {
       "name": "Tyler Goodson",
@@ -4146,23 +4146,23 @@
       "total_points": 42.3
     },
     {
-      "name": "Trevor Etienne",
-      "playerId": 4685350,
-      "position": "RB",
+      "name": "Zach Ertz",
+      "playerId": 15835,
+      "position": "TE",
       "eligible_slots": [
-        "RB",
-        "RB/WR",
+        "WR/TE",
+        "TE",
         "RB/WR/TE",
         "OP",
         "BE",
         "IR"
       ],
-      "pro_team": "CAR",
+      "pro_team": "PHI",
       "injury_status": "ACTIVE",
       "percent_owned": 0.26,
-      "percent_started": 0.09,
-      "projected_total_points": 0.35,
-      "total_points": 10.6
+      "percent_started": 0.08,
+      "projected_total_points": 4.26,
+      "total_points": 16.4
     },
     {
       "name": "Kevin Coleman Jr.",
@@ -4311,7 +4311,7 @@
       "pro_team": "PHI",
       "injury_status": "ACTIVE",
       "percent_owned": 0.23,
-      "percent_started": 0.04,
+      "percent_started": 0.03,
       "projected_total_points": 4.18,
       "total_points": 20.8
     },
@@ -4334,26 +4334,6 @@
       "total_points": 0.0
     },
     {
-      "name": "Luke McCaffrey",
-      "playerId": 4426948,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "WSH",
-      "injury_status": "INJURY_RESERVE",
-      "percent_owned": 0.22,
-      "percent_started": 0.03,
-      "projected_total_points": 0.0,
-      "total_points": 1.6
-    },
-    {
       "name": "Eli Heidenreich",
       "playerId": 5081508,
       "position": "RB",
@@ -4372,6 +4352,26 @@
       "percent_started": 0.03,
       "projected_total_points": 0.0,
       "total_points": 0.0
+    },
+    {
+      "name": "Luke McCaffrey",
+      "playerId": 4426948,
+      "position": "WR",
+      "eligible_slots": [
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "WSH",
+      "injury_status": "INJURY_RESERVE",
+      "percent_owned": 0.21,
+      "percent_started": 0.03,
+      "projected_total_points": 0.0,
+      "total_points": 1.6
     },
     {
       "name": "Case Keenum",
@@ -4467,7 +4467,7 @@
       "pro_team": "NO",
       "injury_status": "OUT",
       "percent_owned": 0.19,
-      "percent_started": 0.02,
+      "percent_started": 0.01,
       "projected_total_points": 0.24,
       "total_points": 14.4
     },
@@ -4701,6 +4701,25 @@
       "percent_started": 0.04,
       "projected_total_points": 2.88,
       "total_points": 9.7
+    },
+    {
+      "name": "AJ Dillon",
+      "playerId": 4239934,
+      "position": "RB",
+      "eligible_slots": [
+        "RB",
+        "RB/WR",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PHI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.16,
+      "percent_started": 0.04,
+      "projected_total_points": 10.15,
+      "total_points": 9.2
     },
     {
       "name": "Darius Slayton",
@@ -4989,25 +5008,6 @@
       "total_points": 9.4
     },
     {
-      "name": "Ben Yurosek",
-      "playerId": 4433959,
-      "position": "TE",
-      "eligible_slots": [
-        "WR/TE",
-        "TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "MIN",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.14,
-      "percent_started": 0.01,
-      "projected_total_points": 6.61,
-      "total_points": 18.1
-    },
-    {
       "name": "Jaydn Ott",
       "playerId": 4685489,
       "position": "RB",
@@ -5045,6 +5045,25 @@
       "percent_started": 0.02,
       "projected_total_points": 0.0,
       "total_points": 2.7
+    },
+    {
+      "name": "Ben Yurosek",
+      "playerId": 4433959,
+      "position": "TE",
+      "eligible_slots": [
+        "WR/TE",
+        "TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "MIN",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.13,
+      "percent_started": 0.01,
+      "projected_total_points": 6.61,
+      "total_points": 18.1
     },
     {
       "name": "Devontez Walker",
@@ -5178,7 +5197,7 @@
       "pro_team": "WSH",
       "injury_status": "INJURY_RESERVE",
       "percent_owned": 0.11,
-      "percent_started": 0.02,
+      "percent_started": 0.01,
       "projected_total_points": 0.0,
       "total_points": 20.9
     },
@@ -5263,25 +5282,6 @@
       "total_points": 0.0
     },
     {
-      "name": "AJ Dillon",
-      "playerId": 4239934,
-      "position": "RB",
-      "eligible_slots": [
-        "RB",
-        "RB/WR",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PHI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.11,
-      "percent_started": 0.02,
-      "projected_total_points": 10.15,
-      "total_points": 9.2
-    },
-    {
       "name": "Ronnie Rivers",
       "playerId": 4243003,
       "position": "RB",
@@ -5336,6 +5336,26 @@
       "percent_started": 0.02,
       "projected_total_points": 0.0,
       "total_points": 9.78
+    },
+    {
+      "name": "Britain Covey",
+      "playerId": 3926231,
+      "position": "WR",
+      "eligible_slots": [
+        "RB/WR",
+        "WR",
+        "WR/TE",
+        "RB/WR/TE",
+        "OP",
+        "BE",
+        "IR"
+      ],
+      "pro_team": "PHI",
+      "injury_status": "ACTIVE",
+      "percent_owned": 0.11,
+      "percent_started": 0.06,
+      "projected_total_points": 3.68,
+      "total_points": 5.6
     },
     {
       "name": "Elijah Sarratt",
@@ -5436,26 +5456,6 @@
       "percent_started": 0.03,
       "projected_total_points": 12.58,
       "total_points": 61.3
-    },
-    {
-      "name": "Britain Covey",
-      "playerId": 3926231,
-      "position": "WR",
-      "eligible_slots": [
-        "RB/WR",
-        "WR",
-        "WR/TE",
-        "RB/WR/TE",
-        "OP",
-        "BE",
-        "IR"
-      ],
-      "pro_team": "PHI",
-      "injury_status": "ACTIVE",
-      "percent_owned": 0.1,
-      "percent_started": 0.05,
-      "projected_total_points": 3.68,
-      "total_points": 5.6
     },
     {
       "name": "Erick All Jr.",
