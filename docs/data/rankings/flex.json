@@ -1,19 +1,22 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/flex.php",
-  "fetched_at": "2026-12-24T05:05:49.358457+00:00",
+  "fetched_at": "2026-12-24T13:22:22.998188+00:00",
   "headers": [
     "",
     "",
     "",
     "",
     "",
+    "CONSENSUS SENTIMENT",
     "THIS WEEK",
     "RK",
     "WSIS",
     "Player Name",
     "POS",
     "OPP",
+    "UPSIDE (?)",
+    "BUST (?)",
     "MATCHUP (?)"
   ],
   "rows": [
@@ -23,6 +26,8 @@
       "Jahmyr Gibbs (DET)",
       "RB1",
       "vs. NYG",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
@@ -31,6 +36,8 @@
       "Chuba Hubbard (CAR)",
       "RB2",
       "at PIT",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
@@ -39,6 +46,8 @@
       "Kenneth Walker III (KC)",
       "RB3",
       "vs. SF",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
@@ -47,6 +56,8 @@
       "Christian McCaffrey (SF)",
       "RB4",
       "at KC",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
@@ -55,23 +66,29 @@
       "James Cook III (BUF)",
       "RB5",
       "at DEN",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
       "6",
       "",
-      "Jaxon Smith-Njigba (SEA)",
-      "WR1",
-      "vs. LAR",
-      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
+      "Tony Pollard (TEN)",
+      "RB6",
+      "at LV",
+      "",
+      "",
+      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
       "7",
       "",
-      "Tony Pollard (TEN)",
-      "RB6",
-      "at LV",
-      "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
+      "Jaxon Smith-Njigba (SEA)",
+      "WR1",
+      "vs. LAR",
+      "Coach Upside rating",
+      "Coach Bust rating",
+      "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "8",
@@ -79,6 +96,8 @@
       "Blake Corum (LAR)",
       "RB7",
       "at SEA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
@@ -87,6 +106,8 @@
       "Bhayshul Tuten (JAC) Q",
       "RB8",
       "at DAL",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
@@ -95,6 +116,8 @@
       "Ashton Jeanty (LV)",
       "RB9",
       "vs. TEN",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
@@ -103,6 +126,8 @@
       "Jonathan Taylor (IND)",
       "RB10",
       "vs. CIN",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
@@ -111,6 +136,8 @@
       "Ja'Marr Chase (CIN)",
       "WR2",
       "at IND",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
@@ -119,6 +146,8 @@
       "Sean Tucker (TB)",
       "RB11",
       "at ATL",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
@@ -127,6 +156,8 @@
       "Josh Jacobs (GB) Q",
       "RB12",
       "at CHI",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars"
     ],
     [
@@ -135,6 +166,8 @@
       "CeeDee Lamb (DAL)",
       "WR3",
       "vs. JAC",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
@@ -143,6 +176,8 @@
       "D'Andre Swift (CHI)",
       "RB13",
       "vs. GB",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars"
     ],
     [
@@ -151,23 +186,29 @@
       "Javonte Williams (DAL)",
       "RB14",
       "vs. JAC",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars"
     ],
     [
       "18",
       "",
-      "Omarion Hampton (LAC)",
+      "Derrick Henry (BAL)",
       "RB15",
-      "at MIA",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
+      "vs. CLE",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ],
     [
       "19",
       "",
-      "Derrick Henry (BAL)",
+      "Omarion Hampton (LAC)",
       "RB16",
-      "vs. CLE",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
+      "at MIA",
+      "",
+      "",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars"
     ],
     [
       "20",
@@ -175,6 +216,8 @@
       "Justin Jefferson (MIN)",
       "WR4",
       "vs. WAS",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars"
     ]
   ]
