@@ -1,17 +1,20 @@
 {
   "source": "scrape",
   "url": "https://www.fantasypros.com/nfl/rankings/wr.php",
-  "fetched_at": "2026-12-31T05:15:58.034890+00:00",
+  "fetched_at": "2026-12-31T13:58:26.574360+00:00",
   "headers": [
     "",
     "",
     "",
     "",
+    "CONSENSUS SENTIMENT",
     "THIS WEEK",
     "RK",
     "WSIS",
     "Player Name",
     "OPP",
+    "UPSIDE (?)",
+    "BUST (?)",
     "MATCHUP (?)",
     "START/SIT",
     "PROJ. FPTS"
@@ -22,6 +25,8 @@
       "",
       "Jaxon Smith-Njigba (SEA)",
       "at CAR",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A+",
       "16.0"
@@ -31,6 +36,8 @@
       "",
       "Ja'Marr Chase (CIN)",
       "vs. BAL",
+      "Coach Upside rating \u2013 No rating available",
+      "Coach Bust rating \u2013 No rating available",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
       "13.5"
@@ -40,6 +47,8 @@
       "",
       "George Pickens (DAL)",
       "vs. NYG",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
       "13.2"
@@ -49,6 +58,8 @@
       "",
       "Amon-Ra St. Brown (DET)",
       "at CHI",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A+",
       "11.4"
@@ -58,15 +69,19 @@
       "",
       "Malik Nabers (NYG)",
       "at DAL",
+      "Coach Upside rating",
+      "Coach Bust rating",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A+",
-      "11.4"
+      "11.1"
     ],
     [
       "6",
       "",
       "Christian Watson (GB)",
       "vs. HOU",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "A+",
       "10.9"
@@ -76,6 +91,8 @@
       "",
       "Tee Higgins (CIN)",
       "vs. BAL",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
       "10.7"
@@ -85,6 +102,8 @@
       "",
       "Justin Jefferson (MIN)",
       "at NYJ",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
       "10.6"
@@ -94,6 +113,8 @@
       "",
       "Matthew Golden (GB)",
       "vs. HOU",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "A",
       "10.4"
@@ -103,6 +124,8 @@
       "",
       "Zay Flowers (BAL)",
       "at CIN",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A",
       "10.3"
@@ -112,6 +135,8 @@
       "",
       "Parker Washington (JAC)",
       "vs. WAS",
+      "",
+      "",
       "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A",
       "10.2"
@@ -121,6 +146,8 @@
       "",
       "Chris Olave (NO)",
       "at ATL",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
       "10.1"
@@ -130,6 +157,8 @@
       "",
       "Tetairoa McMillan (CAR)",
       "vs. SEA",
+      "",
+      "",
       "1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars 1 out of 5 stars",
       "A",
       "10.1"
@@ -139,15 +168,19 @@
       "",
       "Jameson Williams (DET)",
       "at CHI",
+      "",
+      "",
       "4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars 4 out of 5 stars",
       "A",
-      "10.1"
+      "9.6"
     ],
     [
       "15",
       "",
       "Rome Odunze (CHI)",
       "vs. DET",
+      "",
+      "",
       "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A",
       "9.6"
@@ -157,43 +190,53 @@
       "",
       "DJ Moore (BUF) Q",
       "at MIA",
-      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
-      "A-",
-      "9.4"
-    ],
-    [
-      "17",
       "",
-      "Pat Bryant (DEN)",
-      "at NE",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "",
+      "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
       "A-",
       "9.0"
     ],
     [
-      "18",
+      "17",
       "",
       "Drake London (ATL) Q",
       "vs. NO",
+      "",
+      "",
       "2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars 2 out of 5 stars",
+      "A-",
+      "8.8"
+    ],
+    [
+      "18",
+      "",
+      "Pat Bryant (DEN)",
+      "at NE",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A-",
       "8.9"
     ],
     [
       "19",
       "",
-      "Nico Collins (HOU)",
-      "at GB",
-      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
+      "Luther Burden III (CHI)",
+      "vs. DET",
+      "",
+      "",
+      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
       "A-",
-      "8.8"
+      "8.7"
     ],
     [
       "20",
       "",
-      "Luther Burden III (CHI)",
-      "vs. DET",
-      "5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars 5 out of 5 stars",
+      "Nico Collins (HOU)",
+      "at GB",
+      "",
+      "",
+      "3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars 3 out of 5 stars",
       "A-",
       "8.7"
     ]
